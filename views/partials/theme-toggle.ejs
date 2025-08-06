@@ -1,0 +1,40 @@
+<button id="themeToggleBtn" class="theme-toggle-btn">
+    <i class="fas fa-moon"></i>
+</button>
+
+<script>
+// theme-toggle.ejs içindeki JavaScript
+document.addEventListener('DOMContentLoaded', () => {
+    const themeToggleBtn = document.getElementById('themeToggleBtn');
+    const body = document.body;
+
+    if (!themeToggleBtn) {
+        console.error('Theme toggle button not found!');
+        return;
+    }
+
+    // Sayfa yüklendiğinde localStorage'dan tema tercihini kontrol et
+    const currentTheme = localStorage.getItem('theme');
+    // Burada "dark" yerine "night" yazıyorsanız onu da değiştirmeniz gerekebilir
+    if (currentTheme === 'dark') {
+        body.classList.add('dark-mode');
+        themeToggleBtn.innerHTML = '<i class="fas fa-sun"></i>';
+    } else {
+        body.classList.remove('dark-mode');
+        themeToggleBtn.innerHTML = '<i class="fas fa-moon"></i>';
+    }
+
+    // Butona tıklandığında temayı değiştir
+    themeToggleBtn.addEventListener('click', () => {
+        body.classList.toggle('dark-mode');
+
+        if (body.classList.contains('dark-mode')) {
+            localStorage.setItem('theme', 'dark');
+            themeToggleBtn.innerHTML = '<i class="fas fa-sun"></i>';
+        } else {
+            localStorage.setItem('theme', 'light');
+            themeToggleBtn.innerHTML = '<i class="fas fa-moon"></i>';
+        }
+    });
+});
+</script>

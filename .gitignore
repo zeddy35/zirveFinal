@@ -1,0 +1,148 @@
+# Node modules (zorunlu)
+node_modules/
+
+# Çevresel değişkenler
+.env
+
+# IDE dosyaları
+.vscode/
+*.log
+.DS_Store
+
+# Sistem klasörleri (Windows/macOS)
+Thumbs.db
+ehthumbs.db
+
+# Çıkış dosyaları veya geçici şeyler
+*.zip
+*.bak
+
+# Vercel, Netlify, deploy sistemleri
+.vercel
+.netlify
+
+# Session/cookie temp (eğer varsa)
+sessions/
+
+# Node.js ile ilgili
+node_modules/
+.env
+
+# Sistem / IDE dosyaları
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Cache dosyaları
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.cache/
+dist/
+tmp/
+coverage/
+
+# Kendi script outputların
+data/cachedQuestions.json
+data/ai_failures.json
+
+# Opsiyonel: productionda oluşan şeyler
+/uploads/
+public/uploads/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.pnpm-store/
+
+# environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# logs
+*.log
+logs/
+
+# SQLite Database (very important for your project!)
+*.db
+*.sqlite
+*.sqlite3
+examinai.db # Your specific database file
+
+# runtime files
+*.pid
+*.seed
+*.lock
+
+# build outputs
+dist/
+build/
+.next/ # if you use Next.js
+.nuxt/ # if you use Nuxt.js
+.output/ # if you use Nuxt.js 3+
+
+# optional staging area
+.parcel-cache/
+
+# misc
+.DS_Store
+.vscode/ # VS Code settings, optional but usually ignored
+*.pem # Private keys
+
+# Node.js
+# ------------------------------------
+# Node.js bağımlılıkları ve modül klasörü
+node_modules/
+# Npm debug dosyaları
+npm-debug.log*
+yarn-error.log
+
+# Environment Variables
+# ------------------------------------
+# Gizli API anahtarlarını ve ayarları içerir.
+.env
+
+# Database
+# ------------------------------------
+# SQLite veritabanı dosyası
+*.sqlite
+*.sqlite3
+database.db
+
+# Logs
+# ------------------------------------
+# Log dosyaları
+logs
+*.log
+
+# Build ve Temp Dosyaları
+# ------------------------------------
+# Otomatik oluşturulan ve derlenen dosyalar
+dist/
+build/
+temp/
+tmp/
+
+# Editor ve IDE Ayarları
+# ------------------------------------
+# VS Code
+.vscode/
+
+# JetBrains IDE'leri (WebStorm, IntelliJ vb.)
+.idea/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+testGemini.js

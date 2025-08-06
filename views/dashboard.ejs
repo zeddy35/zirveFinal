@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <title>ChatBot - Zirve</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'apple-light': '#f5f5f7',
+                        'apple-dark': '#1d1d1f',
+                        'apple-blue': '#0071e3',
+                        'apple-gray': '#86868b',
+                        'apple-green': '#34c759',
+                        'apple-red': '#ff3b30',
+                        'apple-purple': '#af52de',
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.3s ease-out',
+                        'fade-in-up': 'fadeInUp 0.4s ease-out',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #f5f5f7 0%, #ffffff 100%);
+        }
+        .apple-card {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.8);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        .apple-btn {
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .apple-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 113, 227, 0.2);
+        }
+        .chat-bubble {
+            max-width: 85%;
+            padding: 0.75rem 1rem;
+            border-radius: 1rem;
+            line-height: 1.5;
+            position: relative;
+            margin-bottom: 0.75rem;
+            animation: fade-in 0.3s ease-out;
+        }
+        @media (min-width: 640px) {
+            .chat-bubble {
+                max-width: 80%;
+                padding: 1rem 1.25rem;
+                border-radius: 1.25rem;
+                margin-bottom: 1rem;
+            }
+        }
+        .user-bubble {
+            background: linear-gradient(135deg, #0071e3 0%, #0062c4 100%);
+            color: white;
+            align-self: flex-end;
+            border-bottom-right-radius: 0.25rem;
+        }
+        .ai-bubble {
+            background-color: #f5f5f7;
+            color: #1d1d1f;
+            align-self: flex-start;
+            border-bottom-left-radius: 0.25rem;
+        }
+        .loading-bubble::after {
+            content: "...";
+            animation: dot-pulse 1.5s infinite;
+        }
+        @keyframes dot-pulse {
+            0%, 20% { content: "."; }
+            40% { content: ".."; }
+            60%, 100% { content: "..."; }
+        }
+        .image-preview {
+            max-height: 180px;
+            max-width: 100%;
+            border-radius: 0.75rem;
+            border: 1px solid #e5e5ea;
+        }
+        @media (min-width: 640px) {
+            .image-preview {
+                max-height: 200px;
+            }
+        }
+        .chat-input {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.8);
+        }
+        .main-content {
+            background-image: radial-gradient(circle at 1px 1px, #e5e5ea 1px, transparent 0);
+            background-size: 18px 18px;
+        }
+        @media (min-width: 768px) {
+            .main-content {
+                background-size: 20px 20px;
+            }
+        }
+    </style>
+</head>
+<body class="text-apple-dark">
+    <%- include('partials/sidebar', { user: user, currentPage: 'chatbot' }) %>
+    
+    <div class="main-content pl-0 lg:pl-64">
+        <div class="flex flex-col h-screen">
+            <!-- Chat Header -->
+            <div class="p-3 sm:p-4 border-b border-gray-200 bg-white/90 backdrop-blur-md">
+                <h2 class="text-lg sm:text-xl font-semibold flex items-center">
+                    <span class="bg-gradient-to-r from-apple-blue to-blue-600 bg-clip-text text-transparent">ExaminAI</span>
+                    <span class="ml-2 text-xs bg-blue-100 text-apple-blue px-2 py-1 rounded-full">AI Asistan</span>
+                </h2>
+            </div>
+            
+            <!-- Chat Messages -->
+            <div 
+                id="chatMessages" 
+                class="flex-1 overflow-y-auto p-3 sm:p-4 space-y-3 sm:space-y-4"
+            >
+                <div class="ai-bubble chat-bubble animate-fade-in">
+                    Merhaba <strong><%= user.fullname || user.username %></strong>! Sana nasıl yardımcı olabilirim?<br>
+                    Bugün hangi konuda çalışmak istersin?
+                </div>
+            </div>
+            
+            <!-- Chat Input -->
+            <div class="p-3 sm:p-4 border-t border-gray-200 chat-input">
+                <form id="chatForm" class="space-y-2">
+                    <div id="imagePreviewContainer" class="flex justify-center" style="display: none;">
+                        <div class="relative">
+                            <img id="imagePreview" src="#" alt="Görsel Önizleme" class="image-preview">
+                            <button 
+                                type="button" 
+                                id="removeImageButton" 
+                                class="absolute -top-2 -right-2 w-5 h-5 sm:w-6 sm:h-6 bg-apple-red text-white rounded-full flex items-center justify-center shadow-sm text-xs sm:text-base"
+                            >
+                                &times;
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center space-x-2">
+                        <input type="file" id="imageUpload" accept="image/*" class="hidden">
+                        <button 
+                            type="button" 
+                            id="uploadButton" 
+                            class="w-8 h-8 sm:w-10 sm:h-10 flex items-center justify-center rounded-full bg-gray-100 hover:bg-gray-200 text-apple-gray text-sm sm:text-base"
+                        >
+                            <i class="fas fa-image"></i>
+                        </button>
+                        
+                        <input 
+                            type="text" 
+                            id="chatInput" 
+                            placeholder="Mesajınızı yazın..." 
+                            autocomplete="off"
+                            class="flex-1 px-3 py-2 sm:px-4 sm:py-2 rounded-full border border-gray-200 focus:border-apple-blue focus:ring-2 focus:ring-blue-100 outline-none transition text-sm sm:text-base"
+                        >
+                        
+                        <button 
+                            type="submit" 
+                            id="sendButton"
+                            class="w-8 h-8 sm:w-10 sm:h-10 md:w-auto md:px-4 flex items-center justify-center rounded-full bg-gradient-to-r from-apple-blue to-blue-600 text-white hover:from-blue-600 hover:to-blue-700 transition text-sm sm:text-base"
+                        >
+                            <i class="fas fa-paper-plane"></i>
+                            <span class="hidden md:inline ml-1">Gönder</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const chatForm = document.getElementById('chatForm');
+        const chatInput = document.getElementById('chatInput');
+        const chatMessages = document.getElementById('chatMessages');
+        const imageUpload = document.getElementById('imageUpload');
+        const uploadButton = document.getElementById('uploadButton');
+        const imagePreviewContainer = document.getElementById('imagePreviewContainer');
+        const imagePreview = document.getElementById('imagePreview');
+        const removeImageButton = document.getElementById('removeImageButton');
+        let uploadedImageBase64 = null;
+
+        // Mesaj ekleme yardımcı fonksiyonu
+        function addMessage(text, isUser = false) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = isUser ? 'user-bubble chat-bubble' : 'ai-bubble chat-bubble';
+            
+            try {
+                if (typeof marked !== 'undefined' && typeof marked.parse === 'function') {
+                    messageDiv.innerHTML = marked.parse(text); 
+                } else {
+                    messageDiv.textContent = text;
+                }
+            } catch (e) {
+                console.error("Marked.js ile Markdown dönüştürme hatası:", e);
+                messageDiv.textContent = text;
+            }
+            
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+            return messageDiv;
+        }
+
+        // Yükle butonuna tıklama olayı
+        uploadButton.addEventListener('click', () => imageUpload.click());
+
+        // Görsel seçildiğinde
+        imageUpload.addEventListener('change', (event) => {
+            const file = event.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    imagePreview.src = e.target.result;
+                    imagePreviewContainer.style.display = 'flex';
+                    uploadedImageBase64 = e.target.result.split(',')[1];
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+
+        // Görseli kaldır butonu
+        removeImageButton.addEventListener('click', () => {
+            imagePreviewContainer.style.display = 'none';
+            imageUpload.value = '';
+            uploadedImageBase64 = null;
+        });
+
+        // Mesaj gönderme fonksiyonu
+        chatForm.addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            const userMessage = chatInput.value.trim();
+            if (!userMessage && !uploadedImageBase64) return;
+
+            // Kullanıcı mesajını ekle
+            if (userMessage) {
+                addMessage(userMessage, true);
+            }
+            
+            // Görsel ekle
+            if (uploadedImageBase64) {
+                const imgContainer = document.createElement('div');
+                imgContainer.className = 'user-bubble chat-bubble p-0 overflow-hidden';
+                const img = document.createElement('img');
+                img.src = imagePreview.src;
+                img.className = 'w-full h-auto max-h-64 sm:max-h-80 object-contain';
+                imgContainer.appendChild(img);
+                chatMessages.appendChild(imgContainer);
+            }
+
+            // Input'u temizle
+            chatInput.value = '';
+            imagePreviewContainer.style.display = 'none';
+            imageUpload.value = '';
+            
+            // Yükleniyor mesajı
+            const loadingMessage = document.createElement('div');
+            loadingMessage.className = 'ai-bubble chat-bubble loading-bubble';
+            loadingMessage.textContent = 'Yazıyor';
+            chatMessages.appendChild(loadingMessage);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+
+            try {
+                const requestBody = {
+                    message: userMessage,
+                    ...(uploadedImageBase64 && { image: uploadedImageBase64 })
+                };
+
+                const response = await fetch('/chatbot/ask-chatbot', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(requestBody),
+                });
+
+                const data = await response.json();
+
+                // Yükleniyor mesajını kaldır
+                chatMessages.removeChild(loadingMessage);
+
+                if (response.ok) {
+                    addMessage(data.reply, false);
+                } else {
+                    const errorDiv = document.createElement('div');
+                    errorDiv.className = 'ai-bubble chat-bubble bg-red-50 text-red-600';
+                    errorDiv.innerHTML = `<i class="fas fa-exclamation-circle mr-1"></i> ${data.error || 'Bir hata oluştu'}`;
+                    chatMessages.appendChild(errorDiv);
+                }
+            } catch (error) {
+                console.error('Fetch hatası:', error);
+                chatMessages.removeChild(loadingMessage);
+                const errorDiv = document.createElement('div');
+                errorDiv.className = 'ai-bubble chat-bubble bg-red-50 text-red-600';
+                errorDiv.innerHTML = `<i class="fas fa-exclamation-circle mr-1"></i> Bağlantı hatası. Lütfen internet bağlantınızı kontrol edin.`;
+                chatMessages.appendChild(errorDiv);
+            } finally {
+                uploadedImageBase64 = null;
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+            }
+        });
+
+        // Enter tuşu ile gönder
+        chatInput.addEventListener('keydown', function(e) {
+            if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                chatForm.dispatchEvent(new Event('submit'));
+            }
+        });
+
+        // Sayfa yüklendiğinde en aşağı kaydır
+        document.addEventListener('DOMContentLoaded', () => {
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        });
+    </script>
+</body>
+</html>

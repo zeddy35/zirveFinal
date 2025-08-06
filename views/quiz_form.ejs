@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ExaminAI - Sınav Oluştur</title>
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'apple-light': '#f5f5f7',
+            'apple-dark': '#1d1d1f',
+            'apple-blue': '#0071e3',
+            'apple-gray': '#86868b',
+            'apple-green': '#34c759',
+            'apple-purple': '#af52de',
+          },
+          animation: {
+            'fade-in': 'fadeIn 0.5s ease-out',
+            'fade-in-up': 'fadeInUp 0.5s ease-out',
+            'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700&display=swap');
+    body {
+      font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: linear-gradient(135deg, #f5f5f7 0%, #ffffff 100%);
+    }
+    .apple-card {
+      backdrop-filter: blur(10px);
+      background: rgba(255, 255, 255, 0.8);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+    }
+    .apple-btn {
+      transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+    .apple-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px rgba(0, 113, 227, 0.2);
+    }
+    .custom-select { position: relative; width: 100%; cursor: pointer; user-select: none; }
+    .select-display { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; border-radius: 12px; border: 1px solid #e5e7eb; background: white; transition: all 0.2s ease; }
+    .custom-select.active .select-display { border-color: #0071e3; }
+    .custom-select .options { display: none; position: absolute; top: 100%; left: 0; right: 0; background: white; border: 1px solid #e5e7eb; border-radius: 12px; margin-top: 4px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); z-index: 10; }
+    .custom-select.active .options { display: block; }
+    .custom-select .option { padding: 12px 16px; transition: background-color 0.2s ease; }
+    .custom-select .option.selected, .custom-select .option:hover { background-color: #f3f4f6; }
+    .custom-select .select-display .chevron { transform: rotate(0); transition: transform 0.2s ease; }
+    .custom-select.active .select-display .chevron { transform: rotate(180deg); }
+    .spinner {
+      border: 4px solid rgba(0, 0, 0, 0.1);
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      border-left-color: #0071e3;
+      animation: spin 1s ease infinite;
+      margin: 0 auto;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body class="text-apple-dark">
+  <div class="main-content">
+    <div class="container mx-auto p-8 animate-fade-in flex items-center justify-center min-h-screen">
+      <div class="apple-card rounded-2xl p-8 w-full max-w-md space-y-6 animate-fade-in">
+        <div class="text-center">
+          <h1 class="text-4xl font-semibold mb-2 bg-gradient-to-r from-apple-blue to-blue-600 bg-clip-text text-transparent">
+            ExaminAI
+          </h1>
+          <p class="text-apple-gray">Akıllı sınav deneme platformu</p>
+        </div>
+
+        <form id="quiz-form" class="space-y-6">
+          <div class="space-y-1">
+            <label for="examType" class="block text-sm font-medium text-apple-gray text-left pl-1">Sınav Türü</label>
+            <div class="custom-select" data-name="examType">
+              <div class="select-display">
+                <span class="selected-text">TYT</span>
+                <svg class="chevron w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+              </div>
+              <div class="options">
+                <div class="option selected" data-value="TYT">TYT</div>
+                <div class="option" data-value="AYT">AYT</div>
+                <div class="option" data-value="YDT">YDT</div>
+              </div>
+            </div>
+            <input type="hidden" name="examType" id="examType-input" value="TYT">
+          </div>
+          
+          <div class="space-y-1">
+            <label for="subject" class="block text-sm font-medium text-apple-gray text-left pl-1">Başlamak İstediğiniz Ders</label>
+            <div class="custom-select" data-name="subject">
+              <div class="select-display">
+                <span class="selected-text">Türkçe</span>
+                <svg class="chevron w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                </svg>
+              </div>
+              <div class="options" id="subject-options">
+              </div>
+            </div>
+            <input type="hidden" name="subject" id="subject-input" value="Türkçe">
+          </div>
+
+          <button type="submit" class="mt-6 w-full px-6 py-3 bg-gradient-to-r from-apple-blue to-blue-600 text-white hover:bg-blue-900 font-semibold rounded-xl apple-btn">
+            Sınavı Oluştur ve Başla
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 inline ml-1" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M10.293 5.293a1 1 0 011.414 0l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414-1.414L12.586 11H5a1 1 0 110-2h7.586l-2.293-2.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </button>
+          <div id="loading-indicator" class="hidden mt-4 text-center">
+            <div class="spinner"></div>
+            <p class="text-sm text-apple-gray">Sınav oluşturuluyor, lütfen bekleyiniz...</p>
+          </div>
+          <div id="error-message" class="hidden mt-4 text-center text-red-500 font-medium"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const subjects = {
+      TYT: ["Türkçe", "Temel Matematik", "Sosyal Bilimler", "Fen Bilimleri"],
+      AYT: ["Matematik", "Fizik", "Kimya", "Biyoloji", "Edebiyat", "Tarih", "Coğrafya"],
+      YDT: ["İngilizce"]
+    };
+
+    function updateSubjects(examType = 'TYT') {
+      const subjectOptions = document.getElementById('subject-options');
+      const subjectSelect = document.querySelector('[data-name="subject"]');
+      const subjectDisplay = subjectSelect.querySelector('.selected-text');
+      const subjectInput = document.getElementById('subject-input');
+      
+      subjectOptions.innerHTML = '';
+      
+      subjects[examType].forEach((subject, index) => {
+        const option = document.createElement('div');
+        option.className = `option ${index === 0 ? 'selected' : ''}`;
+        option.dataset.value = subject;
+        option.textContent = subject;
+        subjectOptions.appendChild(option);
+      });
+      
+      if (subjects[examType].length > 0) {
+        subjectDisplay.textContent = subjects[examType][0];
+        subjectInput.value = subjects[examType][0];
+      }
+    }
+    
+    function initializeCustomSelects() {
+      const customSelects = document.querySelectorAll('.custom-select');
+      customSelects.forEach(select => {
+        const display = select.querySelector('.select-display');
+        const options = select.querySelector('.options');
+        
+        display.addEventListener('click', (e) => {
+          e.stopPropagation();
+          customSelects.forEach(otherSelect => {
+            if (otherSelect !== select) {
+              otherSelect.classList.remove('active');
+            }
+          });
+          select.classList.toggle('active');
+        });
+        
+        options.addEventListener('click', (e) => {
+          if (e.target.classList.contains('option')) {
+            const selectedText = select.querySelector('.selected-text');
+            const hiddenInput = document.getElementById(`${select.dataset.name}-input`);
+            
+            selectedText.textContent = e.target.textContent;
+            
+            if (hiddenInput) {
+              hiddenInput.value = e.target.dataset.value;
+            }
+            
+            options.querySelectorAll('.option').forEach(opt => opt.classList.remove('selected'));
+            e.target.classList.add('selected');
+            select.classList.remove('active');
+            
+            if (select.dataset.name === 'examType') {
+              updateSubjects(e.target.dataset.value);
+            }
+          }
+        });
+      });
+      document.addEventListener('click', () => {
+        customSelects.forEach(select => {
+          select.classList.remove('active');
+        });
+      });
+    }
+
+    document.getElementById('quiz-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      
+      const form = e.target;
+      const loadingIndicator = document.getElementById('loading-indicator');
+      const errorMessage = document.getElementById('error-message');
+      
+      loadingIndicator.classList.remove('hidden');
+      errorMessage.classList.add('hidden');
+      form.querySelector('button[type="submit"]').disabled = true;
+
+      const formData = {
+        subject: document.getElementById('subject-input').value,
+        topic: "Genel Konular",
+        numQuestions: 3, 
+        examType: document.getElementById('examType-input').value
+      };
+
+      try {
+        const response = await fetch('/quiz/generate', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(formData)
+        });
+
+        const result = await response.json();
+        
+        if (response.ok && result.success) {
+          window.location.href = result.redirectUrl;
+        } else {
+          errorMessage.textContent = result.error || 'Sınav oluşturulurken bir hata oluştu.';
+          errorMessage.classList.remove('hidden');
+        }
+      } catch (error) {
+        console.error('Sınav oluşturma hatası:', error);
+        errorMessage.textContent = 'Bir ağ hatası oluştu, lütfen tekrar deneyin.';
+        errorMessage.classList.remove('hidden');
+      } finally {
+        loadingIndicator.classList.add('hidden');
+        form.querySelector('button[type="submit"]').disabled = false;
+      }
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      updateSubjects('TYT');
+      initializeCustomSelects();
+    });
+  </script>
+</body>
+</html>

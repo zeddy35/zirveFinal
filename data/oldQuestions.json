@@ -1,0 +1,3234 @@
+{
+  "TYT_Türkçe_kolay": [
+    {
+      "question": "",
+      "options": [
+        "Hem çalıştı hem de başarılı oldu.",
+        "Yağmur yağdı, sokaklar ıslandı.",
+        "Önce güldü, sonra ağladı.",
+        "Hem kitap okudu hem de film izledi.",
+        "Hem çalışkan hem de zekiydi."
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Dikkatimi vermiştim",
+        "Başarılı olmuştum",
+        "Dikkatimi toplayamamıştım",
+        "Çok çalışmıştım",
+        "Yorulmuştum"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Yüklem",
+        "Özne",
+        "Dolaylı tümleç",
+        "Zarf tümleci",
+        "Nesne"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Geniş zaman",
+        "Şimdiki zaman",
+        "Gelecek zaman",
+        "Geçmiş zaman",
+        "Emir kipi"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Okuduğum kitabı beğendim.",
+        "Sinemaya gittik, film izledik.",
+        "Hem çalıştı, hem de başarılı oldu.",
+        "Güzel bir gün geçirdik, fakat çok yorgun kaldık.",
+        "Yağmur yağdı, sokaklar çamur oldu, eve gittik."
+      ],
+      "correct": "E",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Öğretmen",
+        "Öğrencilere",
+        "Ödev",
+        "Verdi",
+        "Ödev verdi"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Mekân",
+        "Zaman",
+        "Sebep",
+        "Amaç",
+        "Şart"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "İstanbul, Ankara, İzmir büyük şehirlerdir.",
+        "Çalıştım, çabaladım, fakat başarılı olamadım.",
+        "Kitap, kalem, defter, okul malzemeleridir.",
+        "Güzel, akıllı, çalışkan bir öğrencidir.",
+        "Yemek, yedikten sonra, uyudum."
+      ],
+      "correct": "E",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "İşaret zamiri",
+        "Kişi zamiri",
+        "İlişki zamiri",
+        "Belgisiz zamir",
+        "Soru zamiri"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Elbette",
+        "Bilmiyorum",
+        "Çalışkan",
+        "Okulda",
+        "Sabahleyin"
+      ],
+      "correct": "E",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Geniş zaman",
+        "Şimdiki zaman",
+        "Gelecek zaman",
+        "Emir kipi",
+        "Dilim kipi"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Özne",
+        "Yüklem",
+        "Nesne",
+        "Zarf tümleci",
+        "Dolaylı tümleç"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Sıfat",
+        "Zamir",
+        "Edat",
+        "Bağlaç",
+        "Fiil"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Yer",
+        "Zaman",
+        "Şekil",
+        "Kişi",
+        "Sebep"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Geniş zaman",
+        "Şimdiki zaman",
+        "Gelecek zaman",
+        "Geniş zaman",
+        "Geçmiş zaman"
+      ],
+      "correct": "E",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Güzel bir gün geçirdik.",
+        "Kitap okumayı, çok severim.",
+        "Okula, gittim, ders çalıştım.",
+        "Ankara'ya,  yaz tatili için gittik.",
+        "Seninle, yarın görüşürüz."
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "İyelik",
+        "Çoğul",
+        "Yönelme",
+        "Belgisizlik",
+        "Bulunma"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Okuyorum.",
+        "Okuyacağım.",
+        "Okumuştum.",
+        "Okuyordum.",
+        "Okuyacaktım."
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "**(Uzun Paragraf Soruları)**",
+      "options": [],
+      "correct": null,
+      "status": "invalid"
+    },
+    {
+      "question": "Paragrafta Ayşe'nin tatil planlamasıyla ilgili aşağıdakilerden hangisi söylenemez?",
+      "options": [
+        "Tatilini deniz kenarında geçirmek istiyordu.",
+        "Gideceği yeri belirlemekte zorlandı.",
+        "Bodrum, Çeşme ve Antalya seçenekleri arasından birini seçti.",
+        "Tarihi yerleri gezmeyi sevmediği için Antalya'yı seçmedi.",
+        "Sonuçta Antalya'yı tercih etti."
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "Paragrafta kitap okumakla ilgili olarak hangi fayda vurgulanmamıştır?",
+      "options": [
+        "Hayal gücünün gelişmesi",
+        "Yeni ufukların açılması",
+        "Kelime dağarcığının genişlemesi",
+        "Fiziksel sağlığın gelişmesi",
+        "Düşünme becerisinin artması"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "Paragrafta anlatılan atmosfer aşağıdakilerden hangisiyle özetlenebilir?",
+      "options": [
+        "Coşku ve hareketlilik",
+        "Huzur ve nostalji",
+        "Korku ve gerilim",
+        "Heyecan ve macera",
+        "Üzüntü ve yalnızlık"
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "Bu paragrafta ünlü ressamın sanatıyla ilgili aşağıdaki bilgilerden hangisi **yoktur**?",
+      "options": [
+        "Eserleri dünyanın çeşitli müzelerinde sergilenmektedir.",
+        "Doğa ve insanı eserlerinde birleştirir.",
+        "Yağlı boya tekniğini kullanır.",
+        "Eserleri sanatseverler tarafından beğenilmektedir.",
+        "Sadece portre çalışmaları yapmaktadır."
+      ],
+      "correct": "E",
+      "status": "valid"
+    },
+    {
+      "question": "Bu paragrafta yazarın anlattığı eski elma ağacı ile ilgili olarak aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "options": [
+        "Yıllar geçmesine rağmen hala sağlamdır.",
+        "Kökleri toprağa iyice işlemiştir.",
+        "Ağaçta iri, yeşil elmalar vardır.",
+        "Yazarın çocukluk anılarıyla doludur.",
+        "Yazar, ağacı gördüğünde geçmişi ve dedesini hatırlar."
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "Bu paragrafta anlatılan yolculuk ve ev ile ilgili aşağıdakilerden hangisi söylenemez?",
+      "options": [
+        "Yolculuk uzun ve yorucuydu.",
+        "Eve vardıklarında yorgundular.",
+        "Evde dinlenip rahatladılar.",
+        "Evde huzur ve güven buldular.",
+        "Evde büyük bir parti düzenlediler."
+      ],
+      "correct": "E",
+      "status": "valid"
+    },
+    {
+      "question": "Bu paragrafta Ayşe’nin yaşam tarzıyla ilgili aşağıdakilerden hangisi **çıkarılamaz**?",
+      "options": [
+        "Köyde yaşamaktadır.",
+        "Bahçesine özen göstermektedir.",
+        "Doğayı çok sever.",
+        "Zengin ve lüks bir yaşam sürmektedir.",
+        "Kendi yetiştirdiği ürünleri tüketmektedir."
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "Paragrafta anlatılan hava durumu ve ortam aşağıdakilerden hangisiyle özetlenebilir?",
+      "options": [
+        "Güneşli ve sıcak",
+        "Rüzgarlı ve açık",
+        "Yağmurlu ve fırtınalı",
+        "Bulutlu ve sakin",
+        "Karlı ve soğuk"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "Bu paragrafta anlatılan evin özellikleriyle ilgili aşağıdaki ifadelerden hangisi **doğrudur**?",
+      "options": [
+        "Modern ve lüks bir evdir.",
+        "Şehir merkezinde bulunur.",
+        "Eski ve ahşap bir evdir.",
+        "Evin etrafında çok az ağaç vardır.",
+        "Gürültülü ve kalabalık bir yerdir."
+      ],
+      "correct": "C",
+      "status": "valid"
+    }
+  ],
+  "TYT_Temel Matematik_orta": [
+    {
+      "question": "Bir sayının 3 fazlasının 2 katı 16'dır. Bu sayı kaçtır?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "correct": "A",
+      "status": "valid"
+    }
+  ],
+  "TYT_Sosyal Bilgiler_kolay": [
+    {
+      "question": "Aşağıdakilerden hangisi Türkiye'nin bir doğal sınırıdır?",
+      "options": [
+        "Meridyen",
+        "Paralel",
+        "Aras Nehri",
+        "Kara yolu",
+        "Demiryolu"
+      ],
+      "correct": "C",
+      "status": "valid"
+    }
+  ],
+  "AYT_Matematik_zor": [
+    {
+      "question": "f(x) = x² - 6x + 8 fonksiyonunun minimum değeri kaçtır?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correct": "D",
+      "status": "valid"
+    }
+  ],
+  "AYT_Fizik_kolay": [
+    {
+      "question": "Aşağıdakilerden hangisi bir enerjidir?",
+      "options": [
+        "Kuvvet",
+        "Işık",
+        "Isı",
+        "Ses",
+        "Elektrik"
+      ],
+      "correct": "C",
+      "status": "valid"
+    }
+  ],
+  "AYT_Edebiyat_orta": [
+    {
+      "question": "“Sergüzeşt” adlı eser aşağıdaki yazarlardan hangisine aittir?",
+      "options": [
+        "Halit Ziya Uşaklıgil",
+        "Namık Kemal",
+        "Recaizade Mahmut Ekrem",
+        "Samipaşazade Sezai",
+        "Ziya Paşa"
+      ],
+      "correct": "D",
+      "status": "valid"
+    }
+  ],
+  "AYT_Coğrafya_kolay": [
+    {
+      "question": "Türkiye'de en çok yağış alan bölge aşağıdakilerden hangisidir?",
+      "options": [
+        "Akdeniz",
+        "Marmara",
+        "Ege",
+        "Karadeniz",
+        "İç Anadolu"
+      ],
+      "correct": "D",
+      "status": "valid"
+    }
+  ],
+  "YDT_İngilizce_orta": [
+    {
+      "question": "Which word best completes the sentence: \"She is interested ___ learning languages.\"",
+      "options": [
+        "on",
+        "in",
+        "at",
+        "for",
+        "to"
+      ],
+      "correct": "B",
+      "status": "valid"
+    }
+  ],
+  "TYT_Türkçe_orta": [
+    {
+      "question": "**Soru 1:**  Aşağıdaki cümlelerin hangisinde anlamca birbirine zıt anlamlı sözcükler (zıt anlamlı kelimeler) kullanılmıştır?",
+      "options": [
+        "Çalışkan öğrenciler, başarılı sınav sonuçları elde ederler.",
+        "Hem güzel hem de zeki bir kızdı.",
+        "Yağmur yağınca yollar çamur oldu, güneş açınca kurudu.",
+        "Kitabı özenle okudu ve anladı.",
+        "Sınıftaki gürültüden ders işlenemedi."
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 2:** \"Çok çalıştığı halde başarısız oldu.\" cümlesinde hangi anlam ilişkisi vardır?",
+      "options": [
+        "Neden-sonuç",
+        "Amaç-sonuç",
+        "Karşılaştırma",
+        "Koşul-sonuç",
+        "Zıtlık"
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 3:**  Aşağıdaki cümlelerin hangisinde bir anlatım bozukluğu vardır?",
+      "options": [
+        "Hem çalışkan hem de zekiydi.",
+        "Yağmur yağdığı için dışarı çıkamadık.",
+        "Kitabı okuyup, özetini yazdı.",
+        "Hem güzel şarkı söyledi, hem de güzel dans etti.",
+        "O, hem çalışkan, hem de tembel bir öğrenciydi."
+      ],
+      "correct": "E",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 4:**  \"Güneşli bir günde, deniz kenarında yürüyüş yapmak çok keyiflidir.\" cümlesindeki altı çizili sözcük hangi cümle ögesidir?",
+      "options": [
+        "Yüklem",
+        "Özne",
+        "Belirtili nesne",
+        "Zarf tümleci",
+        "Dolaylı tümleç"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 5:**  Aşağıdaki cümlelerin hangisinde \"ki\" bağlacı kullanılmıştır?",
+      "options": [
+        "Okuduğu kitap çok güzelmiş.",
+        "Sınava hazırlanan öğrenciler çok çalışıyor.",
+        "Geldiğine sevindim.",
+        "Çalıştığı için başarılı oldu.",
+        "Bahçedeki çiçekler çok güzel kokuyordu."
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 6:** Aşağıdakilerden hangisi bir zamir değildir?",
+      "options": [
+        "Ben",
+        "Sen",
+        "O",
+        "Masa",
+        "Biz"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 7:**  \"Yazacağım\" kelimesindeki fiilin zamanı nedir?",
+      "options": [
+        "Geniş zaman",
+        "Şimdiki zaman",
+        "Gelecek zaman",
+        "Geçmiş zaman",
+        "Emir kipi"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 8:**  Aşağıdaki cümlelerin hangisinde noktalama yanlışı vardır?",
+      "options": [
+        "Ankara, Türkiye'nin başkentidir.",
+        "Kitap, kalem, defter; öğrencinin olmazsa olmazlarıdır.",
+        "Bugün hava çok güzel; dışarı çıkabiliriz.",
+        "Yarın sınav var, bu yüzden bugün çalışmalıyız.",
+        "Öğrenciler sınavda, başarılı sonuçlar aldılar."
+      ],
+      "correct": "E",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 9:** \"Gittiğini duydum.\" cümlesindeki \"gittiğini\" sözcüğü hangi fiil zamanını ifade eder?",
+      "options": [
+        "Geniş zaman",
+        "Şimdiki zaman",
+        "Gelecek zaman",
+        "Geniş zaman",
+        "geçmiş zaman"
+      ],
+      "correct": "E",
+      "status": "valid"
+    },
+    {
+      "question": "**(10-40. sorular uzun paragraf sorularıdır ve aşağıda yer almaktadır.)**  **(10-15. Sorular aynı paragraftan sorulacaktır.)**  **Paragraf 1:**  Yaşadığımız dünyanın güzelliklerini ve zenginliklerini keşfetmek, insanın doğuştan getirdiği bir merak duygusudur. Bu merak, kimi zaman yemyeşil bir ormanın derinliklerinde kaybolmayı, kimi zaman çorak bir çölün sıcağına göğüs germeyi, kimi zaman buz gibi bir dağın tepesinde rüzgarla boğuşmayı gerektirir.  Her keşif, yeni bilgiler edinme, farklı kültürlerle tanışma ve kendine olan güvenin artması anlamına gelir. Ancak bu keşif yolculukları her zaman kolay ve güvenli olmaz; beklenmedik zorluklarla karşılaşmak, sabır ve azim gerektirmektedir.  Keşif ruhunu taşıyanlar, karşılaştıkları engeller karşısında yılmazlar, aksine daha da heveslenir ve yeni hedefler belirlerler.  Bu süreç, insanın hem fiziksel hem de zihinsel olarak gelişmesine katkıda bulunur.",
+      "options": [],
+      "correct": null,
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 10:** Paragrafta anlatılmak istenen temel düşünce nedir?",
+      "options": [
+        "Doğanın güzellikleri",
+        "Keşif yolculuklarının zorlukları",
+        "Keşif ruhu ve önemi",
+        "Farklı kültürlerle tanışma",
+        "Fiziksel ve zihinsel gelişim"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 11:** Paragrafta, keşif yolculuklarının hangi yönü vurgulanmaktadır?",
+      "options": [
+        "Güvenli ve kolay olması",
+        "Maddi kazanç sağlaması",
+        "Yeni yerler görme fırsatı sunması",
+        "Zorluklar ve engeller içermesi",
+        "Yeni teknolojiler öğrenme imkanı"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 12:**  Paragrafta \"keşif ruhu\" taşıyan kişilerin özelliği nedir?",
+      "options": [
+        "Korkak ve çekingen olmaları",
+        "Engeller karşısında yılmamaları",
+        "Sadece kolay yolları tercih etmeleri",
+        "Yeni hedefler belirlemeyi reddetmeleri",
+        "Maceralı olaylardan kaçınmaları"
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 13:** Paragrafta  \"keşif\" kelimesi hangi anlamda kullanılmıştır?",
+      "options": [
+        "Yeni bir şey bulma veya öğrenme",
+        "Bir yerden bir yere gitme",
+        "Bir sorun çözme",
+        "Bir fikir geliştirme",
+        "Bir sanat eseri yaratma"
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 14:** Paragrafın ana fikrini en iyi özetleyen cümle hangisidir?",
+      "options": [
+        "Dünyanın güzelliklerini keşfetmek önemlidir.",
+        "Keşif yolculukları zorlu olabilir.",
+        "Keşif ruhu, insanı geliştirir ve yeni hedefler koymasını sağlar.",
+        "Farklı kültürler tanımak önemlidir.",
+        "Doğa insan için çok önemlidir."
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 15:** Paragrafta kullanılan dil tarzı aşağıdakilerden hangisidir?     **(16-20. Sorular aynı paragraftan sorulacaktır.)**  **Paragraf 2:**  Dijital çağın getirdiği hız ve iletişim kolaylığı, insanları birbirine daha çok yaklaştırması beklenirken, paradoksal bir şekilde yalnızlaşmayı da beraberinde getirdi.  Sosyal medya platformları üzerinden kurulan ilişkiler, yüzeysel kalırken, gerçek hayattaki sosyal bağlar zayıflamaya başladı.  Sanal dünyanın sunduğu kolaylıklar, gerçek yaşam deneyimlerinin yerini alırken, bireyler kendilerini izole edilmiş hissetmeye başladılar.  Bu durum, özellikle gençler arasında yaygınlaşarak kaygı ve depresyon gibi ruhsal sorunların artmasına katkıda bulunuyor.  Teknolojinin sunduğu imkânları kullanırken, gerçek hayattaki etkileşimleri ihmal etmenin, bireysel ve toplumsal açıdan ciddi sonuçları olduğunu unutmamak gerekir.",
+      "options": [
+        "Duygusal",
+        "Nesnel",
+        "Eleştirel",
+        "Öğretici",
+        "Anlatımcı"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 16:** Paragrafta vurgulanan temel sorun nedir?",
+      "options": [
+        "Teknolojinin hızlı gelişimi",
+        "Sosyal medyanın zararlı etkileri",
+        "Gençler arasında artan ruhsal sorunlar",
+        "Dijital çağın yalnızlaştırıcı etkisi",
+        "Gerçek yaşam deneyimlerinin azalması"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 17:**  Paragrafta \"paradoksal\" kelimesinin anlamı nedir?",
+      "options": [
+        "Beklenmedik",
+        "Açık ve net",
+        "Mantıklı",
+        "Anlaşılır",
+        "Beklenen"
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 18:**  Paragrafta sosyal medyanın etkisi nasıl değerlendirilmektedir?",
+      "options": [
+        "Olumlu",
+        "Yüzeysel ve olumsuz",
+        "Çok etkili",
+        "Çok yararlı",
+        "İnsanları birleştirici"
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 19:**  Paragrafta vurgulanan çözüm önerisi nedir?",
+      "options": [
+        "Teknolojiden tamamen uzak durmak",
+        "Sosyal medya kullanımını artırmak",
+        "Gerçek hayattaki etkileşimleri önemsemek",
+        "Sanal dünyaya daha fazla zaman ayırmak",
+        "Kaygı ve depresyon ilaçları kullanmak"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 20:**  Paragrafın ana fikrini en iyi ifade eden cümle aşağıdakilerden hangisidir?     **(21-25. Sorular aynı paragraftan sorulacaktır.)**  (Yeni bir paragraf gereklidir)  ... (Buraya orta düzeyde 5 soru sorulabilecek yeni bir paragraf eklenmelidir.  Örnek paragraf yazıyorum, siz daha uygun bir paragrafla değiştirebilirsiniz.)   **Paragraf 3:** Türk edebiyatının önemli isimlerinden Yahya Kemal Beyatlı, şiirlerinde genellikle İstanbul'un tarihi güzelliklerini, Osmanlı kültürünü ve nostaljik bir havayı işlemiştir. Şiirlerinde kullanılan seçkin kelimeler, incelikli imgelem ve müzikal bir dil, onu diğer şairlerden ayırır.  Divan edebiyatının geleneğini modern bir üslupla harmanlaması, şiirlerine özgün bir karakter kazandırmıştır.  Onun şiirleri, sadece estetik bir zevk sunmakla kalmaz, aynı zamanda okuyucuda derin düşüncelere ve duygu yoğunluğuna da yol açar.  Yahya Kemal'in şiirlerini anlamak için, onun dönemini ve kültürel arka planını anlamak önemlidir.",
+      "options": [
+        "Teknoloji hızlı bir şekilde gelişmektedir.",
+        "Sosyal medya gençler üzerinde etkilidir.",
+        "Dijitalleşme, beklenmedik bir şekilde yalnızlığa yol açmaktadır.",
+        "Gerçek yaşam deneyimleri önemlidir.",
+        "Ruhsal sorunlar giderek artmaktadır."
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 21:** Paragrafta Yahya Kemal Beyatlı'nın şiirlerinin en belirgin özelliği nedir?",
+      "options": [
+        "Modern ve sade bir dil kullanması",
+        "Kültürel referanslardan yoksun olması",
+        "Seçkin kelimeler, incelikli imgelem ve müzikal bir dil kullanması",
+        "Toplumsal sorunları ele alması",
+        "Romantik bir üslup kullanması"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 22:** Paragrafta Yahya Kemal'in şiirlerinin etkisi nasıl tanımlanmaktadır?",
+      "options": [
+        "Sadece estetik zevk sunar.",
+        "Derin düşüncelere ve duygu yoğunluğuna yol açar.",
+        "Toplumsal bir etki yaratır.",
+        "Sıradan ve anlaşılır bir dil kullanır.",
+        "Kültürel bir anlam taşımaz."
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 23:** Paragrafta Yahya Kemal'in hangi edebiyat geleneğinden etkilendiği belirtilmiştir?",
+      "options": [
+        "Halk edebiyatı",
+        "Batı edebiyatı",
+        "Divan edebiyatı",
+        "Modernizm",
+        "Realizm"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 24:** Yahya Kemal'in şiirlerini anlamak için neye ihtiyaç vardır?",
+      "options": [
+        "Sadece şiirleri ezberlemek",
+        "Onun dönemini ve kültürel arka planını anlamak",
+        "Yalnızca estetik kaygılar taşımak",
+        "Şiirlerin biçimsel özelliklerini incelemek",
+        "Şiirlerindeki imgeleri yorumlamak"
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 25:** Paragrafta Yahya Kemal'in şiirlerinin tarzı nasıl tanımlanabilir?     **(26-40. Sorular için yeni paragraflar eklenmelidir.)**  (Bu kısma orta düzeyde 15 soru sorulabilecek 3-4 paragraf eklenmelidir.)  Her paragraf için 3-5 soru sorulmalıdır.  Örnek olarak 2 paragraf daha ekleyip, soruları ekliyorum:   **Paragraf 4:** Küresel ısınma, insan faaliyetlerinin neden olduğu iklim değişikliğinin en belirgin sonucudur.  Artmakta olan sera gazı emisyonları, dünya genelinde sıcaklık artışlarına, buzul erimelerine ve deniz seviyesinin yükselmesine yol açmaktadır.  Bu durum, ekstrem hava olaylarının sıklığı ve şiddetini artırırken, doğal yaşam alanlarını da tehdit etmektedir.  Küresel ısınmanın etkilerini azaltmak için, yenilenebilir enerji kaynaklarına geçiş, enerji verimliliğini artırma ve sürdürülebilir yaşam tarzlarını benimseme gibi önlemler alınması gerekmektedir.",
+      "options": [
+        "Tamamen modern ve yenilikçi",
+        "Klasik ve geleneksel",
+        "Modern bir üslupla harmanlanmış geleneksel bir tarz",
+        "Anlaşılması zor ve karmaşık",
+        "Şiirsel değil, nesnel"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 26:** Paragrafta ana konu nedir?",
+      "options": [
+        "Sera gazları",
+        "Doğal afetler",
+        "İklim değişikliği",
+        "Küresel ısınma",
+        "Yenilenebilir enerji"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 27:** Küresel ısınmanın ana nedeni paragrafta ne olarak belirtilmiştir?",
+      "options": [
+        "Doğal olaylar",
+        "Yanlış tarım uygulamaları",
+        "İnsan faaliyetleri",
+        "Güneş aktiviteleri",
+        "Volkanik patlamalar"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 28:** Paragrafta küresel ısınmanın sonuçlarından hangisi bahsedilmemiştir?",
+      "options": [
+        "Sıcaklık artışı",
+        "Buzul erimesi",
+        "Deniz seviyesinin yükselmesi",
+        "Ekstrem hava olaylarının artması",
+        "Deprem sıklığının artması"
+      ],
+      "correct": "E",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 29:** Paragrafta küresel ısınmanın etkilerini azaltmak için hangi çözüm önerilerine yer verilmiştir?",
+      "options": [
+        "Enerji verimliliğini artırmak ve sürdürülebilir yaşam tarzlarını benimsemek",
+        "Daha fazla fosil yakıt kullanmak",
+        "Ormanları yok etmeye devam etmek",
+        "Yenilenebilir enerji kaynaklarından uzak durmak",
+        "Ekstrem hava olaylarına karşı hazırlıklı olmamak"
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Paragraf 5:**  Okuma alışkanlığı, bireyin zihinsel ve sosyal gelişiminde hayati bir rol oynar.  Düzenli olarak kitap okumak, kelime dağarcığını genişletir, dil becerilerini geliştirir, hayal gücünü besler ve eleştirel düşünme yeteneğini artırır.  Ayrıca, farklı bakış açılarıyla tanışmayı sağlar, empati kurma yeteneğini geliştirir ve stresle başa çıkma mekanizmalarını güçlendirir.  Okuma alışkanlığı çocuk yaşta kazandırılması gereken ve ömür boyu sürdürülmesi gereken değerli bir alışkanlıktır.",
+      "options": [],
+      "correct": null,
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 30:** Paragrafta okuma alışkanlığının faydaları neler olarak sıralanmıştır?",
+      "options": [
+        "Kelime dağarcığını genişletir, dil becerilerini geliştirir, hayal gücünü besler ve eleştirel düşünme yeteneğini artırır.",
+        "Farklı bakış açılarıyla tanışmayı sağlar, empati kurma yeteneğini geliştirir ve stresle başa çıkma mekanizmalarını güçlendirir.",
+        "A ve B seçeneklerinin tümü",
+        "Sadece kelime dağarcığını genişletir ve dil becerilerini geliştirir.",
+        "Sadece hayal gücünü besler ve eleştirel düşünme yeteneğini artırır."
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 31:** Paragrafta okuma alışkanlığının ne zaman kazandırılması gerektiği vurgulanmaktadır?",
+      "options": [
+        "Lise döneminde",
+        "Üniversite döneminde",
+        "Yetişkinlik döneminde",
+        "Çocuk yaşta",
+        "Okuma alışkanlığının kazandırılması için bir yaş sınırı yoktur"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 32:** Paragrafta okuma alışkanlığının bireyin hangi gelişim alanlarında etkili olduğu vurgulanmaktadır?",
+      "options": [
+        "Fiziksel gelişim",
+        "Zihinsel ve sosyal gelişim",
+        "Duygusal gelişim",
+        "Manevi gelişim",
+        "Maddi gelişim"
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**(Kalan 7 soru için 2 paragraf daha eklenmelidir.  Uzunluk ve zorluk seviyesi orta seviyede olmalıdır.)**  (Buraya 2 yeni paragraf ve her paragraf için 3-4 soru eklenmelidir.)   **(Paragraflar ve sorular eklendikten sonra 40 soru tamamlanmış olacaktır.)**  Örnek olarak, boşlukları tamamlayamadığım için eksik kalmıştır.  Siz isterseniz ben de birkaç paragraf daha ekleyip, soruları üretebilirim.",
+      "options": [],
+      "correct": null,
+      "status": "invalid"
+    }
+  ],
+  "TYT_Türkçe_zor": [
+    {
+      "question": "**Soru 1:** Aşağıdaki cümlelerin hangisinde \"yük\" sözcüğü mecaz anlamda kullanılmıştır?",
+      "options": [
+        "Kamyon, ağır bir yük taşıyordu.",
+        "Omuzlarımda büyük bir yük vardı.",
+        "Görev, ağır bir yük gibiydi üstümde.",
+        "Gemi, yükünü boşalttı limanda.",
+        "Dağlarda yükselen karlar manzarayı güzelleştirmişti."
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 2:**  \"Kimi zaman suskunluğun, sözcüklerden daha etkili olduğunu bilirim.\" cümlesinde altı çizili sözcük grubu hangi anlamı kazandırmaktadır?",
+      "options": [
+        "Karşılaştırma",
+        "Neden-Sonuç",
+        "Zıtlık",
+        "Benzetme",
+        "Amaç-Sonuç"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 3:** Aşağıdaki cümlelerin hangisinde anlatım bozukluğu vardır?",
+      "options": [
+        "Hem çalışkan hem de zekiydi.",
+        "Yağmur yağdığı için dışarı çıkmadık.",
+        "Kitabı okudum, çok beğendim.",
+        "Hem sınavlara hazırlanıyor, hem de çalışıyordu.",
+        "Güzel şarkılar söyleyen, aynı zamanda yetenekli bir piyanistti."
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 4:**  \"İki kardeş, aralarındaki anlaşmazlığa rağmen,  aile büyüklerinin sözünü dinleyerek barıştılar.\" cümlesindeki \"anlaşmazlığa rağmen\" sözü hangi anlamı güçlendirir?",
+      "options": [
+        "Neden",
+        "Amaç",
+        "Zıtlık",
+        "Sonuç",
+        "Koşul"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 5:**  Aşağıdaki cümlelerin hangisinde yazım yanlışı vardır?",
+      "options": [
+        "Dün akşam, güzel bir konser izledik.",
+        "Ankara'ya, otobüsle gittik.",
+        "Çalışmalarını, titizlikle yaptı.",
+        "Üçgenin, köşeleri sivriydi.",
+        "Mükemmel bir performans sergiledi, fakat ödül alamadı."
+      ],
+      "correct": "E",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 6:** Aşağıdaki cümlelerin hangisinde noktalama hatası vardır?",
+      "options": [
+        "Çalıştım, çabaladım; ama başarılı olamadım.",
+        "Yağmur yağıyor, soğuk, rüzgarlı bir hava var.",
+        "Kitap, dergi, gazete; okumayı çok seviyorum.",
+        "Bahçede; güller, papatyalar, lale açmış.",
+        "Ankara'da, İstanbul'da, İzmir'de; birçok güzel yer var."
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 7:** \"Kendisiyle ilgili haberleri okuduktan sonra, oldukça mutsuz oldu.\" cümlesindeki \"kendisi\" zamiri hangi anlamda kullanılmıştır?",
+      "options": [
+        "İşaret zamiri",
+        "Dönüşlü zamir",
+        "Kişi zamiri",
+        "Belgisiz zamir",
+        "Soru zamiri"
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 8:** \"Kitabı özenle okudu,  ancak pek fazla şey anlamadı.\" cümlesinde \"ancak\" sözcüğü hangi anlamı katmaktadır?",
+      "options": [
+        "Zaman",
+        "Amaç",
+        "Koşul",
+        "Karşılaştırma",
+        "Zıtlık"
+      ],
+      "correct": "E",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 9:**  Aşağıdaki cümlelerin hangisinde fiilin zamanı yanlış kullanılmıştır?",
+      "options": [
+        "Yarın sınava gireceğim.",
+        "Dün  kitap okumuştum.",
+        "Şu anda yemek yiyorum.",
+        "Önceki hafta sinemaya gitmiştim.",
+        "Pazartesi günü  konsere gidecekmiş."
+      ],
+      "correct": "E",
+      "status": "valid"
+    },
+    {
+      "question": "**(Soru 10 - 40 arası uzun paragraf soruları aşağıdadır.)**",
+      "options": [],
+      "correct": null,
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 10:**  (Uzun bir paragraf verilecek, örneğin 150-200 kelimelik bir edebi metin parçası).  Paragrafın ana fikri aşağıdakilerden hangisidir? (5 seçenek verilecek)",
+      "options": [],
+      "correct": null,
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 11:** (Aynı paragraf kullanılarak) Paragrafta yazarın hangi duygusu ön plandadır? (5 seçenek verilecek - örneğin; özlem, pişmanlık, umutsuzluk, mutluluk, öfke)",
+      "options": [],
+      "correct": null,
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 12:** (Aynı paragraf kullanılarak) Paragrafta geçen \"... sözcüğünün yerine aşağıdakilerden hangisi getirilebilir?\" (Belirli bir sözcük seçilecek ve 5 eş anlamlı/anlamca yakın sözcük verilecek.)",
+      "options": [],
+      "correct": null,
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 13:** (Aynı paragraf kullanılarak)  Paragrafın dil ve anlatım özellikleriyle ilgili aşağıdaki yargılardan hangisi **yanlıştır**? (5 farklı yargı verilecek;  örneğin:  söz sanatlarına yer verilmiştir,  anlatım oldukça yalındır,  duygusal bir anlatım söz konusudur vs.)",
+      "options": [],
+      "correct": null,
+      "status": "invalid"
+    },
+    {
+      "question": "**(14-40 arası sorular benzer şekilde uzun bir paragraf veya farklı bir uzun paragraf kullanılarak farklı açılardan sorulacaktır.  Her soru farklı bir beceriyi ölçmelidir: ana fikir tespiti, yazarın bakış açısı,  sözcük anlamları,  anlatım özellikleri,  çıkarım yapma,  paragrafın yapısı vs.)**",
+      "options": [],
+      "correct": null,
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 14 - 40:**  (Her soru için yeni bir uzun paragraf verilecek ve farklı bir Türkçe konu bilgisini ölçen çoktan seçmeli soru sorulacaktır. Örnek olarak,  bir paragrafın anlatım biçiminin belirlenmesi,  bir diğer paragrafta kullanılan dilin türünün belirlenmesi,  paragrafın içindeki cümlelerin ögelerinin belirlenmesi,  anlatım bozukluklarının tespiti gibi sorular sorulabilir.)   **Doğru cevaplar:** (14-40 arası soruların doğru cevapları soru sayısına göre belirtilecektir)   **Not:** Bu formatta 40 soru oluşturmak oldukça uzun sürebilir. Yukarıdaki örnekler, soruların nasıl oluşturulabileceğini göstermektedir.  Her bir soru için, zorluk seviyesine uygun bir paragraf veya cümle seçimi ve dikkatlice hazırlanmış seçenekler gereklidir.",
+      "options": [],
+      "correct": null,
+      "status": "invalid"
+    }
+  ],
+  "TYT_Temel_Matematik_kolay": [
+    {
+      "question": "",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "1",
+        "11/10",
+        "4/7",
+        "2/7",
+        "9/10"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "7",
+        "17",
+        "5",
+        "6",
+        "-7"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "{1, 2, 3, 4}",
+        "{1, 4}",
+        "{2, 3}",
+        "{1, 2, 3}",
+        "{2, 3, 4}"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "1/5",
+        "2/5",
+        "3/5",
+        "2/3",
+        "3/2"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": "E",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Veri grubu simetriktir.",
+        "Veri grubu sola çarpıktır.",
+        "Veri grubu sağa çarpıktır.",
+        "Veri grubu normal dağılımlıdır.",
+        "Veri grubu hakkında kesin bir şey söylenemez."
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "50"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "16",
+        "20",
+        "25",
+        "30",
+        "35"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "1/2",
+        "2/3",
+        "3/4",
+        "1/3",
+        "2/5"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "90",
+        "180",
+        "270",
+        "360",
+        "540"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25"
+      ],
+      "correct": "E",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "22",
+        "44",
+        "66",
+        "88",
+        "154"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "12",
+        "16"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "10",
+        "12",
+        "15",
+        "18",
+        "20"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "13",
+        "26",
+        "30",
+        "40",
+        "80"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "5",
+        "10",
+        "25",
+        "50",
+        "125"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Dik üçgen",
+        "Eşkenar üçgen",
+        "İkizkenar üçgen",
+        "Çeşitkenar üçgen",
+        "Köşeli üçgen"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "7",
+        "14",
+        "21",
+        "28",
+        "42"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "16"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "paralel",
+        "dik",
+        "eşit",
+        "yakın",
+        "farklı"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "6",
+        "8",
+        "12",
+        "16",
+        "20"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8",
+        "12"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    }
+  ],
+  "TYT_Temel_Matematik_orta": [
+    {
+      "question": "**Soru 1:** 3/5 + 1/2 - 1/4 işleminin sonucu kaçtır?",
+      "options": [
+        "17/20  B) 19/20  C) 21/20  D) 23/20  E) 1/20"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 2:**  Bir sayının 3 katının 5 fazlası 23 ise, sayı kaçtır?",
+      "options": [
+        "3  B) 4  C) 5  D) 6  E) 7"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 3:**  a/b = 2/3 ve b/c = 4/5 ise, a/c oranı kaçtır?",
+      "options": [
+        "8/15  B) 15/8  C) 6/5  D) 5/6  E) 2/5"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 4:**  Bir otobüsün 3/5'i kadın yolcudur. Erkek yolcu sayısı 12 ise, otobüste toplam kaç yolcu vardır?",
+      "options": [
+        "20  B) 30  C) 40  D) 50  E) 60"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 5:**  2x + 5 = 11 denklemini sağlayan x değeri kaçtır?",
+      "options": [
+        "1  B) 2  C) 3  D) 4  E) 5"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 6:** A = {1, 2, 3} ve B = {2, 3, 4} kümeleri veriliyor. A ∩ B kümesi aşağıdakilerden hangisidir?",
+      "options": [
+        "{1, 2, 3, 4}  B) {1, 2, 3}  C) {2, 3}  D) {2, 3, 4}  E) {1, 4}"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 7:** f(x) = 2x + 1 fonksiyonunda f(3) kaçtır?",
+      "options": [
+        "4  B) 5  C) 6  D) 7  E) 8"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 8:** Bir torbada 3 kırmızı, 2 mavi top vardır. Rastgele çekilen bir topun kırmızı olma olasılığı kaçtır?",
+      "options": [
+        "1/5  B) 2/5  C) 3/5  D) 2/3  E) 3/2"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 9:** 5, 7, 9, 11, 13 sayılarının aritmetik ortalaması kaçtır?",
+      "options": [
+        "9  B) 10  C) 11  D) 12  E) 13"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 10:** Bir veri grubunun medyanı 8 ise, bu veri grubu en az kaç elemanlıdır?",
+      "options": [
+        "1  B) 2  C) 3  D) 4  E) 5"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 11:** 72 sayısının asal çarpanlarını bulunuz.",
+      "options": [
+        "2, 3 B) 2, 9 C) 3, 8 D) 2, 3, 6 E) 2, 4, 9"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 12:**  12 ile 18'in ortak katlarından en küçüğü kaçtır?",
+      "options": [
+        "6 B) 12 C) 18 D) 36 E) 72"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 13:** Bir sınıftaki öğrencilerin 2/3'ü kızdır. Eğer kız öğrenci sayısı 18 ise, sınıfta kaç erkek öğrenci vardır?",
+      "options": [
+        "6 B) 9 C) 12 D) 18 E) 27"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 14:**  x - 5 = 10 denklemini çözünüz. x kaçtır?",
+      "options": [
+        "5 B) 10 C) 15 D) 20 E) 25"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 15:** A={1,3,5} ve B={3,5,7} kümeleri veriliyor. A∪B kümesi hangisidir?",
+      "options": [
+        "{1,3} B) {3,5} C) {1,3,5,7} D) {1,7} E) {}"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 16:** f(x) = x² + 1 fonksiyonunda f(2) kaçtır?",
+      "options": [
+        "2 B) 3 C) 4 D) 5 E) 6"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 17:** Bir zar atıldığında çift sayı gelme olasılığı kaçtır?",
+      "options": [
+        "1/6 B) 1/3 C) 1/2 D) 2/3 E) 5/6"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 18:**  5, 8, 12, 17, 23 sayılarının medyanı kaçtır?",
+      "options": [
+        "8 B) 12 C) 17 D) 23 E) 10"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 19:**  Bir üçgenin iç açılarının toplamı kaç derecedir?",
+      "options": [
+        "90 B) 180 C) 270 D) 360 E) 540"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 20:**  Kenar uzunlukları 3, 4 ve 5 olan üçgenin türü nedir?",
+      "options": [
+        "İkizkenar B) Eşkenar C) Dik üçgen D) Dar açılı üçgen E) Geniş açılı üçgen"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 21:** Dikdörtgenin karşılıklı kenarları...",
+      "options": [
+        "Eşit ve paraleldir B) Eşit ve diktir C) Paralel ve diktir D) Eşittir E) Paraleldir"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 22:**  Yarıçapı 7 cm olan dairenin çevresi kaç cm'dir? (π=22/7 alınız)",
+      "options": [
+        "22 B) 44 C) 66 D) 88 E) 154"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 23:**  Alanı 25 cm² olan karenin çevresi kaç cm'dir?",
+      "options": [
+        "5 B) 10 C) 15 D) 20 E) 25"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 24:** Bir küpün kaç yüzü vardır?",
+      "options": [
+        "4 B) 6 C) 8 D) 10 E) 12"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 25:**  Taban alanı 10 cm² ve yüksekliği 5 cm olan dik prizmanın hacmi kaç cm³'tür?",
+      "options": [
+        "15 B) 25 C) 50 D) 100 E) 150"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 26:**  İki kenarı 6 cm ve 8 cm olan bir dikdörtgenin köşegeninin uzunluğu kaç cm'dir?",
+      "options": [
+        "7 B) 10 C) 12 D) 14 E) 16"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 27:**  Yarıçapı r olan dairenin alanı nasıl hesaplanır?",
+      "options": [
+        "πr  B) 2πr  C) πr²  D) 2πr²  E) 4πr²"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 28:**  Bir eşkenar üçgenin tüm açıları kaç derecedir?",
+      "options": [
+        "45 derece B) 60 derece C) 90 derece D) 120 derece E) 180 derece"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 29:**  Bir kürenin yüzey alanı 4πr² ise, yarıçapı 2 cm olan bir kürenin yüzey alanı kaç cm²'dir?",
+      "options": [
+        "4π B) 8π C) 12π D) 16π E) 20π"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 30:**  Bir dik üçgenin hipotenüsü 10 cm ve bir dik kenarı 6 cm ise, diğer dik kenarın uzunluğu kaç cm'dir?",
+      "options": [
+        "4 B) 6 C) 8 D) 10 E) 12"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 31:**  Alanı 16 cm² olan bir karenin bir kenar uzunluğu kaç cm'dir?",
+      "options": [
+        "2 B) 4 C) 8 D) 16 E) 32"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 32:**  Çevresi 24 cm olan bir eşkenar üçgenin bir kenar uzunluğu kaç cm'dir?",
+      "options": [
+        "6 B) 8 C) 12 D) 24 E) 72"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 33:**  (Görsel gerekli: Bir dairenin içinde bir kare çizilmiş. Dairenin yarıçapı r.)  Dairenin içinde çizilen karenin köşegen uzunluğu nedir?",
+      "options": [
+        "r  B) 2r  C) r√2  D) 2r√2  E) r/√2"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 34:** (Görsel gerekli: Bir dikdörtgenin içine çizilmiş bir daire.) Dikdörtgenin uzun kenarı a, kısa kenarı b ve dairenin çapı d olsun.  d aşağıdakilerden hangisine eşittir?",
+      "options": [
+        "a  B) b  C) min(a,b)  D) max(a,b)  E) (a+b)/2"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 35:**  (Görsel gerekli:  İki dik üçgen birbirine dik kenarlarından bitişik konulmuş.  Her iki üçgenin dik kenar uzunlukları eşit.)  Oluşan şeklin alanı nasıl hesaplanır? (Dik kenar uzunluğu a olsun)",
+      "options": [
+        "a² B) 2a² C) a²/2 D) a E) 2a"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 36:**  (Görsel gerekli: Bir yamuk çizilmiş. Paralel kenarlar a ve b, yükseklik h)  Yamuğun alanı nasıl hesaplanır?",
+      "options": [
+        "(a+b)h B) (a+b)h/2 C) abh D) abh/2 E) (a-b)h/2"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 37:** (Görsel gerekli: Bir silindirin resmi. Yükseklik h, yarıçap r.)  Silindirin hacmi nasıl hesaplanır?",
+      "options": [
+        "πr²h  B) 2πrh  C) 2πr²h  D) πrh  E) 4πr²h"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 38:** (Görsel gerekli: Bir koni resmi. Yükseklik h, yarıçap r.)  Koninin hacmi nasıl hesaplanır?",
+      "options": [
+        "πr²h  B) πr²h/3 C) 2πr²h/3 D) 4πr²h/3  E) πrh"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 39:** (Görsel gerekli: Bir kürenin resmi. Yarıçap r.)  Kürenin hacmi nasıl hesaplanır?",
+      "options": [
+        "4/3πr² B) 4/3πr³ C) 4πr² D) 4πr³ E) 2πr³"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "**Soru 40:** (Görsel gerekli:  Bir kare prizmanın resmi. Bir kenarı a)  Kare prizmanın yüzey alanı nasıl hesaplanır?",
+      "options": [
+        "4a² B) 6a² C) a³ D) 4a³ E) 6a³"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    }
+  ],
+  "TYT_Temel_Matematik_zor": [
+    {
+      "question": "",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "30",
+        "40",
+        "50",
+        "60",
+        "70"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "1/2",
+        "2/3",
+        "3/4",
+        "7/10",
+        "9/10"
+      ],
+      "correct": "E",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "4",
+        "8",
+        "16",
+        "32",
+        "64"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "150",
+        "200",
+        "250",
+        "300",
+        "350"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "12.5",
+        "12.75",
+        "13",
+        "13.5",
+        "14"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "1/6",
+        "1/9",
+        "1/12",
+        "1/18",
+        "1/36"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "1",
+        "5",
+        "13",
+        "17",
+        "25"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "25",
+        "30",
+        "35",
+        "40",
+        "45"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "14π",
+        "28π",
+        "49π",
+        "98π",
+        "196π"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "8√2",
+        "16",
+        "8",
+        "4√2",
+        "16√2"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "4",
+        "8",
+        "16",
+        "10",
+        "6"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "2πr",
+        "4πr",
+        "πr",
+        "πr/2",
+        "8πr"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "7",
+        "10",
+        "14",
+        "12",
+        "28"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "25",
+        "50",
+        "75",
+        "125",
+        "625"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "25",
+        "50",
+        "100",
+        "150",
+        "250"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "54",
+        "27",
+        "108",
+        "135",
+        "72"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "9√3",
+        "18√3",
+        "12√3",
+        "6√3",
+        "3√3"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    }
+  ],
+  "TYT_Fen_Bilimleri_kolay": [
+    {
+      "question": "",
+      "options": [
+        "Kütle Çekim Kanunu",
+        "Eylemsizlik Prensibi",
+        "Newton'un 2. Hareket Yasası",
+        "Enerji Korunumu Yasası",
+        "İş-Enerji Teoremi"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Kaldıraç",
+        "Palanga",
+        "Çivi",
+        "Maşa",
+        "Eğik Düzlem"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Potansiyel Enerjisi",
+        "Kütlesi",
+        "Hızı",
+        "Sürtünme Kuvveti",
+        "Yerçekimi ivmesi"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "mutlaka sıfırdır.",
+        "mutlaka artmaktadır.",
+        "sabit kalır.",
+        "mutlaka azalmaktadır.",
+        "yön değiştirir."
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Azalır",
+        "Değişmez",
+        "Artar",
+        "Sıfır olur",
+        "Negatif olur"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "10 Joule",
+        "0 Joule",
+        "-10 Joule",
+        "1 Joule",
+        "Bilinmez"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Düzgün hareket",
+        "Düzgün yavaşlama hareketi",
+        "Düzgün hızlanan hareket",
+        "Değişken hız hareketi",
+        "Durağan hareket"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Erime",
+        "Donma",
+        "Yoğuşma",
+        "Kaynama",
+        "Buharlaşma"
+      ],
+      "correct": "E",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Saf altın",
+        "Saf su",
+        "Hava",
+        "Saf oksijen",
+        "Saf demir"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "3",
+        "2",
+        "1",
+        "4",
+        "0"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Sadece ürünlerin kütlesi korunur.",
+        "Sadece giren maddelerin kütlesi korunur.",
+        "Giren maddelerin toplam kütlesi, ürünlerin toplam kütlesine eşittir.",
+        "Giren maddelerin kütlesi, ürünlerin kütlesinden daha fazladır.",
+        "Giren maddelerin kütlesi, ürünlerin kütlesinden daha azdır."
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Nötron",
+        "Elektron",
+        "Proton",
+        "İyon",
+        "İzotop"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Suyun buharlaşması",
+        "Buzun erimesi",
+        "Şeker suda çözünmesi",
+        "Odunun yanması",
+        "Tuzun suda çözünmesi"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Ribozom",
+        "Mitokondri",
+        "Kloroplast",
+        "Çekirdek",
+        "Sitoplazma"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Glikoz",
+        "Sakkaroz",
+        "Fruktoz",
+        "Deoksiriboz",
+        "Riboz"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Çam ağacı",
+        "Mantar",
+        "Alg",
+        "Fotosentez yapan bakteri",
+        "Ot"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Otçullar",
+        "Etçiller",
+        "Ayrıştırıcılar",
+        "Bitkiler",
+        "Omurgasızlar"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Protein",
+        "Karbonhidrat",
+        "Yağ",
+        "DNA",
+        "RNA"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    }
+  ],
+  "TYT_Fen_Bilimleri_orta": [
+    {
+      "question": "**Soru 1:**  Sabit süratle hareket eden bir otomobilin ivmesi nedir?",
+      "options": [
+        "Sıfırdır.",
+        "Sabit bir değerdir.",
+        "Sürekli artmaktadır.",
+        "Sürekli azalmaktadır.",
+        "Yön değiştirir."
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 2:**  Ağırlığı 50 N olan bir cismi 2 metre yukarı kaldırmak için yapılan iş kaç Joule'dür? (g=10 m/s²)",
+      "options": [
+        "25 J",
+        "50 J",
+        "100 J",
+        "200 J",
+        "500 J"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 3:**  Bir cismin kinetik enerjisi hızının karesiyle doğru orantılıdır. Hızı iki katına çıkan bir cismin kinetik enerjisi kaç katına çıkar?",
+      "options": [
+        "2 kat",
+        "4 kat",
+        "8 kat",
+        "1/2 kat",
+        "1/4 kat"
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 4:**  Eğimsiz bir düzlemde hareket eden bir cisim üzerine etkiyen sürtünme kuvveti, cismin ağırlığıyla nasıl ilişkilidir?",
+      "options": [
+        "Doğru orantılıdır.",
+        "Ters orantılıdır.",
+        "Bağımsızdır.",
+        "Karesiyle doğru orantılıdır.",
+        "Kareköküyle ters orantılıdır."
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 5:**  Bir kaldıraçta yük kolu 40 cm, kuvvet kolu 200 cm ise yükün ağırlığı 100 N olduğunda kuvvetin büyüklüğü kaç N olmalıdır?",
+      "options": [
+        "20 N",
+        "50 N",
+        "100 N",
+        "200 N",
+        "500 N"
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 6:**  Sabit bir kuvvetle hareket eden bir cismin ivmesi sıfır ise, cisim nasıl hareket halindedir?",
+      "options": [
+        "Sabit hızla hareket eder.",
+        "Sabit ivmeyle hareket eder.",
+        "Değişken hızla hareket eder.",
+        "Durma noktasındadır.",
+        "Serbest düşme halindedir."
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 7:**  Bir makaralı sistemde kuvvetten kazanç sağlanıyorsa, yoldan ne olur?",
+      "options": [
+        "Kazanç sağlanır.",
+        "Kayıp yaşanır.",
+        "Değişmez.",
+        "Bazen kazanç bazen kayıp olur.",
+        "Belirsizdir."
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 8:**  Suyun kaynama noktası 100 °C'dir. Suyun buhar haline geçmesi hangi olaydır?",
+      "options": [
+        "Yoğunlaşma",
+        "Donma",
+        "Buharlaşma",
+        "Erime",
+        "Süblimleşme"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 9:**  Bir bileşikteki elementlerin kütle oranı sabittir. Bu kural hangisidir?",
+      "options": [
+        "Avogadro Kanunu",
+        "Boyle-Mariotte Kanunu",
+        "Dalton’un Atom Kuramı",
+        "Sabit Oranlar Kanunu",
+        "Korunma Kanunu"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 10:**  Aynı sıcaklık ve basınçta eşit hacimdeki gazlar, eşit sayıda molekül içerir. Bu ifade hangi kanuna aittir?",
+      "options": [
+        "Boyle-Mariotte Kanunu",
+        "Charles Kanunu",
+        "Avogadro Kanunu",
+        "Dalton'un kısmi basınçlar kanunu",
+        "Gay-Lussac Kanunu"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 11:**  Hangi madde türü belirli bir erime ve kaynama noktasına sahip değildir?",
+      "options": [
+        "Saf madde",
+        "Bileşik",
+        "Karışım",
+        "Element",
+        "İyonik bileşik"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 12:**  Atom numarası 17 olan elementin elektron dizilimi nasıl olur?",
+      "options": [
+        "2, 8, 7",
+        "2, 7, 8",
+        "2, 8, 8, 1",
+        "7, 2, 8",
+        "8, 2, 7"
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 13:**  Kimyasal tepkimelerde kütle ne olur?",
+      "options": [
+        "Oluşur.",
+        "Yok olur.",
+        "Korunur.",
+        "Değişir.",
+        "Azalır."
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 14:**  Suyun kimyasal formülü nedir?",
+      "options": [
+        "CO2",
+        "H2O",
+        "NaCl",
+        "O2",
+        "N2"
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 15:**  Prokaryotik hücrelerde hangi organel bulunmaz?",
+      "options": [
+        "Ribozom",
+        "Sitoplazma",
+        "Hücre zarı",
+        "Mitokondri",
+        "DNA"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 16:**  DNA'nın yapısında bulunan şeker hangisidir?",
+      "options": [
+        "Riboz",
+        "Deoksiriboz",
+        "Glikoz",
+        "Fruktoz",
+        "Sakkaroz"
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 17:**  Fotosentez olayı hangi canlılar tarafından gerçekleştirilir?",
+      "options": [
+        "Sadece hayvanlar",
+        "Sadece bitkiler",
+        "Sadece mantarlar",
+        "Sadece bitkiler ve bazı bakteriler",
+        "Tüm canlılar"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 18:**  Bir ekosistemin abiyotik faktörlerine örnek verilebilir?",
+      "options": [
+        "Bitkiler",
+        "Hayvanlar",
+        "Mantarlar",
+        "Su ve hava",
+        "Bakteriler"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 19:**  Kalıtımın temel birimi nedir?",
+      "options": [
+        "Hücre",
+        "Organ",
+        "Gen",
+        "Kromozom",
+        "Protein"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 20:**  Besin zincirinde en üst basamakta yer alan canlılara ne denir?",
+      "options": [
+        "Üreticiler",
+        "Tüketiciler",
+        "Ayrıştırıcılar",
+        "Üst avcılar",
+        "Birincil tüketiciler"
+      ],
+      "correct": "D",
+      "status": "valid"
+    }
+  ],
+  "TYT_Fen_Bilimleri_zor": [
+    {
+      "question": "**Soru 1:**  Bir cisim yatay düzlemde sabit hızla hareket ederken, üzerine yatayla 30°lik açı yapacak şekilde F büyüklüğünde bir kuvvet etki etmektedir. Cismin ivmesi sıfır olduğuna göre, cismin ağırlığı ile sürtünme kuvveti arasındaki ilişki aşağıdakilerden hangisidir? (Cismin kütlesi m, yer çekimi ivmesi g)",
+      "options": [
+        "mg = Fcos30°",
+        "mg = Fsin30°",
+        "mg = F",
+        "mg = F/cos30°",
+        "mg = F/sin30°"
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 2:**  Potansiyel enerjisi 100 J olan bir cisim, sürtünmesiz bir eğik düzlemden aşağı kaymaktadır. Cisim eğik düzlemde 20 J kinetik enerji kazandıktan sonra, eğik düzlemdeki yüksekliği ne kadar azalmıştır? (g=10 m/s²)",
+      "options": [
+        "1 m",
+        "2 m",
+        "0.2 m",
+        "0.5 m",
+        "1.5 m"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 3:**  Bir kaldıraçta, yük kolu 20 cm, kuvvet kolu 80 cm ise, 100 N'luk bir yükü dengelemek için gereken kuvvet kaç N'dur?",
+      "options": [
+        "25 N",
+        "50 N",
+        "100 N",
+        "200 N",
+        "400 N"
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 4:**  Bir cisim, yatay düzlemde sabit hızla hareket ederken, üzerine yatayla 45°lik açı yapan F büyüklüğünde bir kuvvet etkiyorsa, sürtünme kuvvetinin büyüklüğü ne kadardır?",
+      "options": [
+        "F",
+        "F/√2",
+        "F√2",
+        "2F",
+        "F/2"
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 5:**  Bir cisim serbest düşüşte iken kinetik enerjisi 100 J'dür. Yerden yüksekliği 20 m ise kütlesi kaç kg'dır? (g=10 m/s²)",
+      "options": [
+        "1 kg",
+        "2 kg",
+        "5 kg",
+        "10 kg",
+        "20 kg"
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 6:**  Sabit bir hızla dönen bir çembersel yörüngede hareket eden bir cismin ivmesi;",
+      "options": [
+        "Sıfırdır.",
+        "Yörüngenin merkezine doğrudur.",
+        "Yörüngenin teğetine doğrudur.",
+        "Yörüngenin merkezinden dışarı doğrudur.",
+        "Yörüngenin merkezine doğru ve hıza bağlıdır."
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 7:**  Bir makaralı sistemde, 100 N'luk bir yükü 25 N'luk bir kuvvetle dengelemek için, kuvvet kolunun yük koluna oranı kaç olmalıdır?",
+      "options": [
+        "1/4",
+        "1/2",
+        "2",
+        "4",
+        "10"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 8:**  Aynı sıcaklık ve basınç altında, eşit hacimdeki iki gazın sahip olduğu;",
+      "options": [
+        "Molekül sayısı farklıdır.",
+        "Atom sayısı farklıdır.",
+        "Kütleleri aynıdır.",
+        "Madde miktarları aynıdır.",
+        "Yoğunlukları aynıdır."
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 9:**  Bir bileşiğin %40'ı karbon, %6.67'si hidrojen ve geri kalanı oksijen ise, en basit formülü nedir? (C:12, H:1, O:16)",
+      "options": [
+        "CH2O",
+        "C2H4O2",
+        "C3H6O3",
+        "CH3O",
+        "C2H6O"
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 10:**  2HCl + Zn → ZnCl2 + H2 reaksiyonuna göre, 1 mol Zn ile tepkimeye giren HCl miktarı kaç moldür?",
+      "options": [
+        "0.5",
+        "1",
+        "1.5",
+        "2",
+        "4"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 11:**  Sabit sıcaklıkta, bir gazın basıncını iki katına çıkardığımızda hacmi ne olur?",
+      "options": [
+        "iki katına çıkar.",
+        "yarısına iner.",
+        "değişmez.",
+        "dört katına çıkar.",
+        "dörtte biri olur."
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 12:**  Aşağıdakilerden hangisi kimyasal bir değişim örneğidir?",
+      "options": [
+        "Suyun buharlaşması",
+        "Şekerin suda çözünmesi",
+        "Demir paslanması",
+        "Buzun erimesi",
+        "Tuzun öğütülmesi"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 13:**  Bir atomda proton sayısı 17 ve nötron sayısı 20 ise, atom numarası ve kütle numarası sırasıyla nedir?",
+      "options": [
+        "17, 20",
+        "20, 17",
+        "17, 37",
+        "37, 17",
+        "20, 37"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 14:**  Bir organizmanın genotipinde bulunan bir genin fenotipik ifadesinin baskılanması olayına ne ad verilir?",
+      "options": [
+        "Mutasyon",
+        "Epistazi",
+        "Pleiotropi",
+        "Crossing-over",
+        "Kodominans"
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 15:**  Mitoz bölünmenin sonucu oluşan hücrelerin kromozom sayıları ana hücreyle nasıl ilişkilidir?",
+      "options": [
+        "İki kat fazladır.",
+        "Yarısı kadardır.",
+        "Aynıdır.",
+        "Üç kat fazladır.",
+        "Dört kat fazladır."
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 16:**  Aşağıdakilerden hangisi, bir ekosistemde enerji transferini en iyi açıklayan kavramdır?",
+      "options": [
+        "Besin zinciri",
+        "Biyolojik çeşitlilik",
+        "Popülasyon",
+        "Biyom",
+        "Habitat"
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 17:**  DNA replikasyonunda hangi enzim, DNA zincirinin açılmasından sorumludur?",
+      "options": [
+        "DNA polimeraz",
+        "RNA polimeraz",
+        "Ligaz",
+        "Helikaz",
+        "Primase"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 18:**  Bir besin zincirinde, birincil tüketiciler aşağıdakilerden hangilerini tüketir?",
+      "options": [
+        "Üreticiler",
+        "İkincil tüketiciler",
+        "Üçüncül tüketiciler",
+        "Ayrıştırıcılar",
+        "Hem üreticileri hem de ikincil tüketicileri"
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 19:**  Aşağıdakilerden hangisi, bir hücrenin prokaryotik olduğunu gösterir?",
+      "options": [
+        "Zarlı organelleri bulunur.",
+        "DNA'sı çekirdekte bulunur.",
+        "Ribosomu yoktur.",
+        "Hücre duvarı bulunur.",
+        "Sitoplazması yoktur."
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 20:**  Meiosis (Mayoz) bölünmenin ana amacı nedir?",
+      "options": [
+        "Vücut hücrelerinin onarımı",
+        "Gametlerin (üreme hücrelerinin) oluşumu",
+        "Somatik hücrelerin çoğalması",
+        "Hücre büyüklüğünün artırılması",
+        "Organizmanın büyümesi"
+      ],
+      "correct": "B",
+      "status": "valid"
+    }
+  ],
+  "TYT_Sosyal_Bilgiler_kolay": [
+    {
+      "question": "",
+      "options": [
+        "Mısır",
+        "İndus",
+        "Sümer",
+        "Çin",
+        "Maya"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Yavuz Sultan Selim",
+        "Kanuni Sultan Süleyman",
+        "Fatih Sultan Mehmed",
+        "Osman Gazi",
+        "II. Bayezit"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Osmanlı Devleti'nin ekonomik kalkınması",
+        "Mondros Ateşkes Antlaşması'nın ağır şartları",
+        "Balkan Savaşları'ndaki zaferler",
+        "İtilaf Devletleri'nin desteği",
+        "Milliyetçilik akımının zayıflığı"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Milliyetçilik",
+        "Cumhuriyetçilik",
+        "Devletçilik",
+        "Halkçılık",
+        "Laiklik"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Daire",
+        "Üçgen",
+        "Kare",
+        "Yıldız",
+        "Ok"
+      ],
+      "correct": "E",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Tundra iklimi",
+        "Çöl iklimi",
+        "Tropikal iklim",
+        "Akdeniz iklimi",
+        "Karasal iklim"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Çöller",
+        "Dağlar",
+        "Ovalar ve kıyı şeritleri",
+        "Kutup bölgeleri",
+        "Yüksek dağlık alanlar"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Yoğun nüfus",
+        "Gelişmiş altyapı",
+        "Tarım ve hayvancılık faaliyetlerine dayalı olması",
+        "Sanayinin gelişmiş olması",
+        "Çok katlı binalar"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Ahlak Felsefesi",
+        "Siyaset Felsefesi",
+        "Bilgi Felsefesi",
+        "Güzel Sanatlar Felsefesi",
+        "Mantık Felsefesi"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Güç",
+        "Zenginlik",
+        "Erdem",
+        "Şöhret",
+        "Güven"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Reenkarnasyon",
+        "Tek Tanrı inancı (Tevhid)",
+        "Çok tanrı inancı (Şirk)",
+        "Budizm'e inanç",
+        "Ateşperestlik"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "İbadet",
+        "İman",
+        "Ahlaki değerler",
+        "Tarih",
+        "Hukuk"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Ölçek",
+        "Eksen",
+        "Sembol",
+        "Koordinat",
+        "Rota"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Avrupa",
+        "Güney Amerika",
+        "Asya'nın güney ve güneydoğusu",
+        "Afrika'nın kuzeyi",
+        "Avustralya"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Ekonomik gelişme",
+        "Sanayileşme",
+        "Deprem",
+        "Turizm",
+        "Eğitim seviyesi"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Tarım alanlarının genişlemesi",
+        "Sanayi ve ticaretin gelişmesi",
+        "Nüfusun kırsal kesimde artması",
+        "Doğal afetler",
+        "Göçlerin kırsaldan şehre olması"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Nasıl iyi bir insan olabiliriz?",
+        "Güzellik nedir?",
+        "Bilgi nedir ve nasıl elde edilir?",
+        "Adil bir toplum nasıl kurulur?",
+        "Sanatın amacı nedir?"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Sadaka vermek",
+        "Oruç tutmak",
+        "Namaz kılmak",
+        "Zina yapmak",
+        "Hac yapmak"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    }
+  ],
+  "TYT_Sosyal_Bilgiler_orta": [
+    {
+      "question": "",
+      "options": [
+        "Verimli toprakların az olması",
+        "Çöl ikliminin etkisiyle yağışların düzensizliği",
+        "Nüfusun az olması ve iş gücünün yetersizliği",
+        "Tarım aletlerinin yetersizliği",
+        "Hayvancılığın gelişmiş olması"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Moğol istilası",
+        "Haçlı seferleri",
+        "Bizans'ın güçlü olması",
+        "Selçuklu Devleti'nin dağılması",
+        "Anadolu'da iç savaşların olması"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Yunan ordusunun Anadolu'dan tamamen çekilmesini sağlamıştır.",
+        "Milli Mücadele'nin uluslararası alanda tanınmasını sağlamıştır.",
+        "Yunan ordusunun moralini bozmuş ve ilerlemesini durdurmuştur.",
+        "Mondros Ateşkes Antlaşması'nın iptal edilmesine neden olmuştur.",
+        "TBMM'nin kurulmasını sağlamıştır."
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Çok partili siyasi hayatın tesis edilmesi",
+        "Laik bir devlet düzeninin kurulması",
+        "Devletin ekonomide düzenleyici ve yönlendirici rol üstlenmesi",
+        "Eğitim ve öğretimin çağdaşlaştırılması",
+        "Ulusal egemenliğin teminat altına alınması"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Ölçek",
+        "Pusula",
+        "Renk skalası",
+        "Efsane",
+        "Projeksiyon"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Zeytin",
+        "Buğday",
+        "Çay",
+        "Narenciye",
+        "Bağ"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "İşsizlik",
+        "Kuraklık",
+        "Orman yangını",
+        "Deprem",
+        "Çölleşme"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Doğal afetler",
+        "Eğitim olanaklarının azlığı",
+        "Daha iyi yaşam koşulları ve iş imkanları",
+        "Tarım aletlerinin yetersizliği",
+        "Toprak erozyonu"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Rasyonalizm",
+        "İdealizm",
+        "Empirizm",
+        "Mantıkçılık",
+        "Varoluşçuluk"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Etik Egoizm",
+        "Etik Nihilizm",
+        "Etik Relativizm",
+        "Etik Deontoloji",
+        "Etik Ütilitarizm"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Ahiret inancı",
+        "Peygamberlere inanç",
+        "Allah'ın birliğine inanç",
+        "Kıyamet inancı",
+        "Melekler inancı"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Bencillik",
+        "Kin ve düşmanlık",
+        "Adalet ve dürüstlük",
+        "Yalan söylemek",
+        "Hırsızlık"
+      ],
+      "correct": "C",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Yükseklik farklarını",
+        "Nüfus yoğunluğunu",
+        "Bitki örtüsünü",
+        "Siyasi sınırları",
+        "Yolları"
+      ],
+      "correct": "A",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Milliyetçilik",
+        "Devletçilik",
+        "Halkçılık",
+        "Laiklik",
+        "İnkılapları"
+      ],
+      "correct": "D",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Yavuz Sultan Selim",
+        "Kanuni Sultan Süleyman",
+        "Fatih Sultan Mehmet",
+        "II. Bayezid",
+        "I. Selim"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Milli birlik ve beraberlik",
+        "Yabancı devletlerin müdahalesi",
+        "Türk halkının direnişi",
+        "Atatürk'ün liderliği",
+        "Mondros Mütarekesi'nin imzalanması"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Akıl",
+        "Deneyim",
+        "Sezgi",
+        "Vahiy",
+        "Doğuştan gelen fikirler"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    },
+    {
+      "question": "",
+      "options": [
+        "Yaşlı nüfusun fazla olduğu",
+        "Genç nüfusun fazla olduğu",
+        "Doğum oranının düşük olduğu",
+        "Ölüm oranının yüksek olduğu",
+        "Göç hareketlerinin fazla olduğu"
+      ],
+      "correct": "B",
+      "status": "invalid"
+    }
+  ],
+  "TYT_Sosyal_Bilgiler_zor": [
+    {
+      "question": "**Soru 1:**  Mezopotamya uygarlıklarında sulama sistemlerinin gelişmesi hangi faktörün önemini en çok artırmıştır?",
+      "options": [
+        "Demir işçiliğinin gelişmesi",
+        "Tapınak ekonomisinin güçlenmesi",
+        "Savaşçı sınıfının hakimiyeti",
+        "Ticaretin yaygınlaşması",
+        "Göçebe yaşam tarzının devam etmesi"
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 2:**  Osmanlı Devleti'nde Kanunnameler'in düzenli bir şekilde uygulanmamasının en önemli sebebi aşağıdakilerden hangisidir?",
+      "options": [
+        "Merkezi otoritenin zayıflığı",
+        "Yeniçeri Ocağı'nın isyanları",
+        "Timar sisteminin bozulması",
+        "Aşiretlerin güçlenmesi",
+        "Avrupa devletlerinin baskısı"
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 3:**  Kurtuluş Savaşı sürecinde, Mondros Ateşkes Antlaşması'nın Türk ulusal hareketi açısından en olumsuz etkisi aşağıdakilerden hangisidir?",
+      "options": [
+        "Osmanlı Devleti'nin fiilen işgal edilmesi",
+        "Milli sınırların belirsizleşmesi",
+        "Milletlerarası alanda yalnız kalma",
+        "Ekonomik krize girme",
+        "Ulusal birlik ve beraberliğin zayıflaması"
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 4:**  Atatürk ilkelerinden laikliğin, toplum hayatına en önemli katkısı aşağıdakilerden hangisidir?",
+      "options": [
+        "Ekonomik kalkınmanın hızlandırılması",
+        "Milli birliğin sağlanması",
+        "Eğitim sisteminin modernleştirilmesi",
+        "Din ve vicdan özgürlüğünün güvence altına alınması",
+        "Toplumsal cinsiyet eşitliğinin tesis edilmesi"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 5:**  Bir haritada, enlem ve boylamların oluşturduğu ızgara sistemi, hangi unsurun belirlenmesinde en çok yardımcı olur?",
+      "options": [
+        "Yükseklik",
+        "Yeryüzü şekilleri",
+        "İklim bölgeleri",
+        "Nüfus yoğunluğu",
+        "Konum"
+      ],
+      "correct": "E",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 6:**  Akdeniz ikliminin bitki örtüsü üzerindeki etkisi aşağıdakilerden hangisiyle daha çok ilişkilendirilebilir?",
+      "options": [
+        "Yüksek nem oranı",
+        "Yaz kuraklığı",
+        "Bol yağış",
+        "Soğuk kışlar",
+        "Karasal etkiler"
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 7:**  Nüfus piramitlerinde daralan taban, hangi demografik özelliği gösterir?",
+      "options": [
+        "Yüksek doğum oranı",
+        "Düşük ölüm oranı",
+        "Hızlı nüfus artışı",
+        "Düşük doğum oranı",
+        "Göç alımı"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 8:**  Kıyı bölgelerinin yerleşme açısından avantajlı olmasının en önemli nedeni aşağıdakilerden hangisidir?",
+      "options": [
+        "Verimli topraklar",
+        "Maden kaynakları",
+        "Ulaşım kolaylığı",
+        "Güvenli alanlar",
+        "Kuraklık riskinin azlığı"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 9:**  Bilgi felsefesinde, ampirizm akımının temel savı aşağıdakilerden hangisidir?",
+      "options": [
+        "Doğru bilginin akıl yoluyla elde edildiği",
+        "Tüm bilginin deneyimden kaynaklandığı",
+        "Doğrulanabilir bilginin tek geçerli bilgi türü olduğu",
+        "Bilginin doğuştan geldiği",
+        "Bilginin mutlak ve değişmez olduğu"
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 10:**  Ahlak felsefesinde ödev etiği, hangi kavrama en çok önem verir?",
+      "options": [
+        "Sonuç",
+        "Niyet",
+        "Görev",
+        "Mutluluk",
+        "Sezgi"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 11:** İslam'da tevhid inancı, hangi temel unsuru vurgular?",
+      "options": [
+        "Peygamberlere inanma",
+        "Kitaplara inanma",
+        "Allah'ın birliğine inanma",
+        "Ahiret gününe inanma",
+        "Meleklerin varlığına inanma"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 12:**  İslam ahlakında adalet ilkesinin önemi aşağıdakilerden hangisiyle açıklanabilir?",
+      "options": [
+        "Toplumsal barışın sağlanması",
+        "Kişisel çıkarların gözetilmesi",
+        "Ekonomik refahın artırılması",
+        "Siyasi istikrarın sağlanması",
+        "Kültürel çeşitliliğin korunması"
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 13:**  İlk Çağ Mezopotamya'sında gelişen çivi yazısı, hangi malzemeye yazılmıştır?",
+      "options": [
+        "Papirüs",
+        "Kil tabletler",
+        "Ahşap levhalar",
+        "Deri parşömenler",
+        "Mermer taşlar"
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 14:**  Osmanlı Devleti'nde \"Kaptan-ı Derya\" unvanı hangi göreve sahip kişiye verilirdi?",
+      "options": [
+        "Yeniçeri Ağası",
+        "Sadrazam",
+        "Büyük vezir",
+        "Donanma Komutanı",
+        "Şeyhülislam"
+      ],
+      "correct": "D",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 15:**  Mustafa Kemal Atatürk'ün Samsun'a çıkışı, hangi tarihte gerçekleşmiştir?",
+      "options": [
+        "1919",
+        "1920",
+        "1921",
+        "1922",
+        "1923"
+      ],
+      "correct": "A",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 16:**  Atatürk ilkelerinden halkçılık, hangi temel değeri ön plana çıkarır?",
+      "options": [
+        "Milliyetçilik",
+        "Laiklik",
+        "Demokrasi",
+        "Adalet",
+        "Eşitlik"
+      ],
+      "correct": "E",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 17:**  Bir haritada, eğim çizgileri (izohyps) hangi unsuru gösterir?",
+      "options": [
+        "Yağış miktarı",
+        "Sıcaklık",
+        "Yükseklik farkları",
+        "Nüfus yoğunluğu",
+        "Bitki örtüsü"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 18:**  Muson ikliminin en belirgin özelliği aşağıdakilerden hangisidir?",
+      "options": [
+        "Yıllık yağış miktarının azlığı",
+        "Yaz ve kış sıcaklık farkının fazla olması",
+        "Yağışın mevsimsel olarak değişmesi",
+        "Kurak ve yarı kurak bölgelerin yaygın olması",
+        "Karasal iklim özelliklerinin baskın olması"
+      ],
+      "correct": "C",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 19:**  Nüfus yoğunluğunun yüksek olduğu bölgelerde genellikle hangi sorunlar yaşanır? (Birden fazla doğru cevap olabilir ancak en önemli olanı seçiniz)",
+      "options": [
+        "İşsizlik",
+        "Konut sorunu",
+        "Çevre kirliliği",
+        "Trafik sıkışıklığı",
+        "Altyapı yetersizliği"
+      ],
+      "correct": "B",
+      "status": "valid"
+    },
+    {
+      "question": "**Soru 20:**  Rasyonalizm felsefesinin temel iddiası nedir?",
+      "options": [
+        "Tüm bilgiler deneyimden gelir.",
+        "Doğru bilginin kaynağı akıldır.",
+        "Ahlaki değerler görecelidir.",
+        "Varoluş özünden önce gelir.",
+        "Bilgi, inançtan bağımsızdır."
+      ],
+      "correct": "B",
+      "status": "valid"
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geçmiş Sınavlar - Zirve</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'apple-light': '#f5f5f7',
+                        'apple-dark': '#1d1d1f',
+                        'apple-blue': '#0071e3',
+                        'apple-gray': '#86868b',
+                        'apple-green': '#34c759',
+                        'apple-purple': '#af52de',
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-out',
+                        'fade-in-up': 'fadeInUp 0.5s ease-out',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .exam-history-card {
+            transition: all 0.3s ease;
+            border-left: 4px solid transparent;
+        }
+        .exam-history-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        .score-circle {
+            width: 50px;
+            height: 50px;
+            border-width: 3px;
+        }
+        @media (min-width: 640px) {
+            .score-circle {
+                width: 60px;
+                height: 60px;
+            }
+        }
+        .progress-bar {
+            height: 6px;
+            border-radius: 3px;
+        }
+        .progress-fill {
+            height: 100%;
+            border-radius: 3px;
+        }
+        .empty-state {
+            background-image: radial-gradient(#e2e8f0 1px, transparent 1px);
+            background-size: 16px 16px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen flex">
+    <%- include('partials/sidebar', { user: user, currentPage: 'past_exams' }) %>
+    <main class="flex-1 p-4 sm:p-6 lg:ml-64">
+        <div class="max-w-7xl mx-auto">
+            <!-- Header -->
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center mb-6 sm:mb-8">
+                <div>
+                    <h1 class="text-xl sm:text-2xl font-bold text-gray-800 flex items-center">
+                        <i class="fas fa-history text-orange-500 mr-2 sm:mr-3"></i>
+                        Geçmiş Sınavlar
+                    </h1>
+                    <p class="text-sm sm:text-base text-gray-600 mt-1">Tamamladığınız tüm sınavların kayıtları</p>
+                </div>
+            </div>
+
+            <!-- Stats Summary -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mb-6 sm:mb-8">
+                <div class="bg-white p-3 sm:p-4 rounded-lg sm:rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-xs sm:text-sm text-gray-500 mb-1">Toplam Sınav</p>
+                    <p class="text-xl sm:text-2xl font-bold text-gray-800"><%= stats?.totalExams || 0 %></p>
+                </div>
+                <div class="bg-white p-3 sm:p-4 rounded-lg sm:rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-xs sm:text-sm text-gray-500 mb-1">Ortalama Başarı</p>
+                    <p class="text-xl sm:text-2xl font-bold text-gray-800"><%= stats?.averageScore ? Math.round(stats.averageScore) + '%' : '0%' %></p>
+                </div>
+                <div class="bg-white p-3 sm:p-4 rounded-lg sm:rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-xs sm:text-sm text-gray-500 mb-1">Toplam Soru</p>
+                    <p class="text-xl sm:text-2xl font-bold text-gray-800"><%= stats?.totalQuestions || 0 %></p>
+                </div>
+                <div class="bg-white p-3 sm:p-4 rounded-lg sm:rounded-xl shadow-sm border border-gray-100">
+                    <p class="text-xs sm:text-sm text-gray-500 mb-1">Son Sınav</p>
+                    <p class="text-xl sm:text-2xl font-bold text-gray-800"><%= stats?.lastExamDate ? new Date(stats.lastExamDate).toLocaleDateString('tr-TR') : 'Yok' %></p>
+                </div>
+            </div>
+
+            <!-- Exams List -->
+            <div id="examsList" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+                <% if (exams.length > 0) { %>
+                    <% exams.forEach(exam => { %>
+                        <a href="/quiz/review/<%= exam.id %>" class="exam-history-card bg-white rounded-lg sm:rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+                            <div class="p-4 sm:p-5">
+                                <div class="flex justify-between items-start mb-3 sm:mb-4">
+                                    <div>
+                                        <h3 class="font-bold text-base sm:text-lg text-gray-800 mb-1"><%= exam.subject || 'Genel Sınav' %></h3>
+                                        <p class="text-xs sm:text-sm text-gray-500"><%= exam.topic || 'Çeşitli Konular' %></p>
+                                    </div>
+                                    <span class="text-xs bg-gray-100 text-gray-600 px-2 py-1 rounded-full">
+                                        <%= exam.examType || 'TYT' %>
+                                    </span>
+                                </div>
+
+                                <div class="flex items-center justify-between mb-3 sm:mb-4">
+                                    <div class="score-circle rounded-full border-blue-200 border flex flex-col items-center justify-center">
+                                        <span class="text-base sm:text-lg font-bold text-blue-600"><%= exam.score %></span>
+                                        <span class="text-xs text-gray-500">/<%= exam.totalQuestions %></span>
+                                    </div>
+                                    <div class="flex-1 ml-3 sm:ml-4">
+                                        <p class="text-xs sm:text-sm text-gray-600 mb-1 flex justify-between">
+                                            <span>Başarı Oranı</span>
+                                            <span class="font-medium"><%= Math.round((exam.score / exam.totalQuestions) * 100) %>%</span>
+                                        </p>
+                                        <div class="progress-bar bg-gray-200">
+                                            <div class="progress-fill bg-blue-500" style="width: <%= (exam.score / exam.totalQuestions) * 100 %>%"></div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="grid grid-cols-2 gap-2 text-xs sm:text-sm mb-3 sm:mb-4">
+                                    <div class="bg-green-50 text-green-600 px-2 py-1 rounded text-center">
+                                        <i class="fas fa-check mr-1"></i> <%= exam.score %> Doğru
+                                    </div>
+                                    <div class="bg-red-50 text-red-600 px-2 py-1 rounded text-center">
+                                        <i class="fas fa-times mr-1"></i> <%= exam.totalQuestions - exam.score %> Yanlış
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-gray-50 px-4 sm:px-5 py-2 sm:py-3 border-t border-gray-100 flex justify-between items-center">
+                                <span class="text-xs text-gray-500">
+                                    <i class="far fa-clock mr-1"></i> <%= new Date(exam.createdAt).toLocaleDateString('tr-TR') %>
+                                </span>
+                                <span class="text-xs text-blue-500 font-medium hover:underline">
+                                    Detayları Gör <i class="fas fa-chevron-right ml-1"></i>
+                                </span>
+                            </div>
+                        </a>
+                    <% }); %>
+                <% } else { %>
+                    <div class="col-span-full">
+                        <div class="empty-state bg-white rounded-lg sm:rounded-xl shadow-sm border border-gray-100 p-6 sm:p-12 text-center">
+                            <div class="mx-auto w-16 h-16 sm:w-24 sm:h-24 bg-gray-100 rounded-full flex items-center justify-center mb-3 sm:mb-4">
+                                <i class="fas fa-clipboard-list text-gray-400 text-2xl sm:text-3xl"></i>
+                            </div>
+                            <h3 class="text-base sm:text-lg font-medium text-gray-700 mb-1 sm:mb-2">Henüz sınav geçmişiniz yok</h3>
+                            <p class="text-sm sm:text-base text-gray-500 mb-3 sm:mb-4">Yeni bir sınav oluşturarak başlayabilirsiniz</p>
+                            <a href="/quiz" class="inline-flex items-center px-3 py-1 sm:px-4 sm:py-2 bg-blue-500 text-white rounded-md sm:rounded-lg hover:bg-blue-600 transition-colors text-sm sm:text-base">
+                                <i class="fas fa-plus mr-1 sm:mr-2"></i> Yeni Sınav Oluştur
+                            </a>
+                        </div>
+                    </div>
+                <% } %>
+            </div>
+
+            <!-- Pagination -->
+            <% if (exams.length > 0 && pagination) { %>
+                <div class="mt-6 sm:mt-8 flex justify-center">
+                    <nav class="inline-flex rounded-md shadow-sm -space-x-px">
+                        <% if (pagination.currentPage > 1) { %>
+                            <a href="?page=<%= pagination.currentPage - 1 %>" class="px-2 sm:px-3 py-1 sm:py-2 rounded-l-md border border-gray-300 bg-white text-gray-500 hover:bg-gray-50 text-sm">
+                                <i class="fas fa-chevron-left"></i>
+                            </a>
+                        <% } %>
+                        
+                        <% for (let i = 1; i <= pagination.totalPages; i++) { %>
+                            <a href="?page=<%= i %>" class="px-3 sm:px-4 py-1 sm:py-2 border-t border-b border-gray-300 <%= i === pagination.currentPage ? 'bg-blue-50 text-blue-600 border-blue-200' : 'bg-white text-gray-500 hover:bg-gray-50' %> text-sm">
+                                <%= i %>
+                            </a>
+                        <% } %>
+                        
+                        <% if (pagination.currentPage < pagination.totalPages) { %>
+                            <a href="?page=<%= pagination.currentPage + 1 %>" class="px-2 sm:px-3 py-1 sm:py-2 rounded-r-md border border-gray-300 bg-white text-gray-500 hover:bg-gray-50 text-sm">
+                                <i class="fas fa-chevron-right"></i>
+                            </a>
+                        <% } %>
+                    </nav>
+                </div>
+            <% } %>
+        </div>
+    </main>
+
+    <script>
+        // Filter and sort functionality
+        document.addEventListener('DOMContentLoaded', () => {
+            const filterBtn = document.getElementById('filterBtn');
+            const sortBtn = document.getElementById('sortBtn');
+            
+            // Filter dropdown
+            filterBtn?.addEventListener('click', (e) => {
+                // Implement filter dropdown logic
+                console.log('Filter clicked');
+            });
+            
+            // Sort dropdown
+            sortBtn?.addEventListener('click', (e) => {
+                // Implement sort dropdown logic
+                console.log('Sort clicked');
+            });
+        });
+    </script>
+</body>
+</html>

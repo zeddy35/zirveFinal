@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= quizDetails.subject %> Sınavı - ExaminAI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'apple-light': '#f5f5f7',
+                        'apple-dark': '#1d1d1f',
+                        'apple-blue': '#0071e3',
+                        'apple-gray': '#86868b',
+                        'apple-green': '#34c759',
+                        'apple-purple': '#af52de',
+                        'apple-red': '#ff3b30'
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-out',
+                        'fade-in-up': 'fadeInUp 0.5s ease-out',
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #f5f5f7 0%, #ffffff 100%);
+        }
+        .apple-card {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.8);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        .apple-btn {
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .apple-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 113, 227, 0.2);
+        }
+        .option-radio {
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border: 2px solid #e5e5ea;
+            border-radius: 50%;
+            outline: none;
+            transition: all 0.2s ease;
+            flex-shrink: 0;
+        }
+        .option-radio:checked {
+            border: 6px solid #0071e3;
+        }
+        .question-dot {
+            transition: all 0.2s ease;
+            width: 40px;
+            height: 40px;
+        }
+        .question-dot:hover {
+            transform: scale(1.05);
+        }
+        .timer-pulse {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(255, 59, 48, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(255, 59, 48, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(255, 59, 48, 0); }
+        }
+        .progress-bar {
+            height: 6px;
+            background-color: #e5e5ea;
+            border-radius: 3px;
+            overflow: hidden;
+        }
+        .progress-fill {
+            height: 100%;
+            background-color: #0071e3;
+            transition: width 0.3s ease;
+        }
+        .option-label {
+            transition: background-color 0.2s ease;
+        }
+        .option-label:hover {
+            background-color: #f5f5f7;
+        }
+    </style>
+</head>
+<body class="text-apple-dark">
+    <div class="main-content">
+        <div class="container mx-auto p-8 animate-fade-in flex flex-col items-center min-h-screen">
+            <% if (!readonlyMode) { %>
+                <div class="fixed top-4 right-4 bg-white px-4 py-2 rounded-xl shadow-lg text-lg font-semibold text-apple-red flex items-center timer-pulse">
+                    <i class="fas fa-clock mr-2"></i>
+                    <span id="timer"><%= quizDetails.duration || 30 %>:00</span>
+                </div>
+            <% } %>
+
+            <div class="apple-card rounded-2xl p-8 w-full max-w-2xl space-y-6">
+                <!-- Progress bar -->
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width: <%= ((index + 1) / quizQuestions.length) * 100 %>%"></div>
+                </div>
+
+                <!-- Quiz header -->
+                <div class="text-center">
+                    <h1 class="text-3xl font-semibold text-apple-dark mb-1">
+                        <span class="bg-gradient-to-r from-apple-blue to-blue-600 bg-clip-text text-transparent"><%= quizDetails.subject %></span> Sınavı
+                    </h1>
+                    <p class="text-sm text-apple-gray">
+                        Soru <%= index + 1 %> / <%= quizQuestions.length %> 
+                        <% if (quizDetails.topic) { %>• Konu: <%= quizDetails.topic %><% } %>
+                    </p>
+                </div>
+
+                <!-- Question form -->
+                <form id="quizForm" class="space-y-6">
+                    <% const currentQuestion = quizQuestions[index]; %>
+                    <div class="bg-white p-6 rounded-xl border border-gray-100">
+                        <p class="text-lg font-medium mb-6 text-apple-dark whitespace-pre-line">
+                            <%- currentQuestion.question %>
+                        </p>
+
+                        <div class="space-y-3">
+                            <% if (currentQuestion.options) { %>
+                                <% const optionKeys = Object.keys(currentQuestion.options); %>
+                                <% optionKeys.forEach(key => { %>
+                                    <label class="option-label flex items-start space-x-3 p-4 rounded-xl cursor-pointer">
+                                        <input 
+                                            type="radio" 
+                                            name="answer" 
+                                            value="<%= key %>"
+                                            class="option-radio mt-1"
+                                            <%= answers && answers[index] === key ? 'checked' : '' %>
+                                            <%= readonlyMode ? 'disabled' : '' %>
+                                        >
+                                        <span class="text-apple-dark flex-grow whitespace-pre-line">
+                                            <span class="font-medium"><%= key %>)</span> <%- currentQuestion.options[key] %>
+                                        </span>
+                                    </label>
+                                <% }); %>
+                            <% } else { %>
+                                <p class="text-apple-red font-medium">Bu soru için şıklar yüklenemedi.</p>
+                            <% } %>
+                        </div>
+                    </div>
+
+                    <!-- Navigation buttons -->
+                    <div class="flex justify-between">
+                        <% if (index > 0) { %>
+                            <button 
+                                type="button" 
+                                onclick="changeQuestion(<%= index - 1 %>)" 
+                                class="px-5 py-2.5 bg-apple-light rounded-xl hover:bg-gray-100 apple-btn flex items-center"
+                            >
+                                <i class="fas fa-arrow-left mr-2"></i>
+                                Önceki
+                            </button>
+                        <% } else { %>
+                            <div></div>
+                        <% } %>
+
+                        <% if (index < quizQuestions.length - 1) { %>
+                            <button 
+                                type="button" 
+                                onclick="changeQuestion(<%= index + 1 %>)" 
+                                class="px-5 py-2.5 bg-gradient-to-r from-apple-blue to-blue-600 text-white rounded-xl apple-btn flex items-center"
+                            >
+                                Sonraki
+                                <i class="fas fa-arrow-right ml-2"></i>
+                            </button>
+                        <% } else if (!readonlyMode) { %>
+                            <button 
+                                type="button" 
+                                onclick="submitQuiz()" 
+                                class="px-5 py-2.5 bg-gradient-to-r from-apple-green to-green-500 text-white rounded-xl apple-btn flex items-center"
+                            >
+                                Sınavı Bitir
+                                <i class="fas fa-check ml-2"></i>
+                            </button>
+                        <% } %>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Question navigation dots -->
+            <div class="flex flex-wrap justify-center gap-3 mt-8 max-w-2xl mx-auto">
+                <% for(let i = 0; i < quizQuestions.length; i++) { %>
+                    <button
+                        type="button"
+                        onclick="changeQuestion(<%= i %>)"
+                        class="question-dot rounded-full flex items-center justify-center
+                        <%= i === index ? 'bg-gradient-to-r from-apple-blue to-blue-600 text-white shadow-md' : 
+                            (answers && answers[i] ? 'bg-gradient-to-r from-apple-green to-green-500 text-white' : 'bg-apple-light text-apple-gray') %> 
+                        font-medium"
+                        title="Soru <%= i + 1 %>"
+                    >
+                        <%= i + 1 %>
+                    </button>
+                <% } %>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        // Quiz data from server
+        const quizData = {
+            answers: <%- answers ? JSON.stringify(answers) : '{}' %>,
+            questions: <%- JSON.stringify(quizQuestions) %>,
+            currentIndex: <%= index %>,
+            readonly: <%- readonlyMode %>,
+            duration: <%= quizDetails.duration || 30 %> * 60 // Convert minutes to seconds
+        };
+
+        // Timer functionality
+        let remainingTime = quizData.duration;
+        let timerInterval;
+
+        function startTimer() {
+            const timerDisplay = document.getElementById('timer');
+            
+            // Initial display
+            updateTimerDisplay(timerDisplay);
+            
+            timerInterval = setInterval(() => {
+                remainingTime--;
+                updateTimerDisplay(timerDisplay);
+                
+                if (remainingTime <= 0) {
+                    clearInterval(timerInterval);
+                    if (!quizData.readonly) {
+                        submitQuiz();
+                    }
+                }
+            }, 1000);
+        }
+
+        function updateTimerDisplay(element) {
+            const minutes = Math.floor(remainingTime / 60);
+            const seconds = remainingTime % 60;
+            element.textContent = `${minutes}:${seconds < 10 ? '0' : ''}${seconds}`;
+            
+            // Change color when time is running out
+            if (remainingTime <= 60) {
+                element.parentElement.classList.add('text-apple-red');
+                element.parentElement.classList.add('animate-pulse');
+            }
+        }
+
+        // Answer selection
+        document.getElementById('quizForm').addEventListener('change', (e) => {
+            if (e.target.name === 'answer') {
+                quizData.answers[quizData.currentIndex] = e.target.value;
+            }
+        });
+
+        // Question navigation
+        function changeQuestion(newIndex) {
+            // Save current answer before navigating
+            const selectedAnswer = document.querySelector('input[name="answer"]:checked');
+            if (selectedAnswer) {
+                quizData.answers[quizData.currentIndex] = selectedAnswer.value;
+            }
+            
+            // Redirect to new question
+            const queryParams = new URLSearchParams();
+            queryParams.set('index', newIndex);
+            queryParams.set('answers', encodeURIComponent(JSON.stringify(quizData.answers)));
+            
+            window.location.href = `/quiz/start?${queryParams.toString()}`;
+        }
+
+        // Quiz submission
+        async function submitQuiz() {
+            clearInterval(timerInterval);
+            
+            // Save final answer
+            const selectedAnswer = document.querySelector('input[name="answer"]:checked');
+            if (selectedAnswer) {
+                quizData.answers[quizData.currentIndex] = selectedAnswer.value;
+            }
+
+            try {
+                const response = await fetch('/quiz/submit', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({ 
+                        answers: quizData.answers,
+                        timeSpent: quizData.duration - remainingTime,
+                        examId: '<%= quizDetails.id %>'
+                    })
+                });
+
+                const result = await response.json();
+                
+                if (response.ok && result.success) {
+                    window.location.href = result.redirectUrl || '/quiz/result';
+                } else {
+                    alert(result.message || 'Sınav gönderilirken bir hata oluştu.');
+                }
+            } catch (error) {
+                console.error('Sınav gönderme hatası:', error);
+                alert('Bir ağ hatası oluştu, lütfen tekrar deneyin.');
+            }
+        }
+        
+        // Initialize timer if in quiz mode
+        if (!quizData.readonly) {
+            startTimer();
+        }
+    </script>
+</body>
+</html>

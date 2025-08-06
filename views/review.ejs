@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <%- include('partials/header') %>
+    <title>Soru İncelemesi - ExaminAI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'apple-light': '#f5f5f7',
+                        'apple-dark': '#1d1d1f',
+                        'apple-blue': '#0071e3',
+                        'apple-gray': '#86868b',
+                        'apple-green': '#34c759',
+                        'apple-purple': '#af52de',
+                        'apple-red': '#ff3b30'
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-out',
+                        'fade-in-up': 'fadeInUp 0.5s ease-out',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #f5f5f7 0%, #ffffff 100%);
+        }
+        .apple-card {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.8);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        .apple-btn {
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .apple-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 113, 227, 0.2);
+        }
+        .question-container {
+            background-color: #f5f5f7;
+            border-left: 4px solid #0071e3;
+        }
+        .correct-option {
+            background-color: #f0fdf4;
+            border-left: 4px solid #34c759;
+        }
+        .incorrect-option {
+            background-color: #fef2f2;
+            border-left: 4px solid #ff3b30;
+        }
+        .neutral-option {
+            background-color: #ffffff;
+            border-left: 4px solid #e5e5ea;
+        }
+        .explanation-box {
+            background-color: #f5f5f7;
+            border-left: 4px solid #0071e3;
+        }
+        .nav-btn {
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .nav-btn:hover {
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="text-apple-dark">
+    <%- include('partials/navbar') %>
+    
+    <main class="flex-grow container mx-auto px-4 py-8 animate-fade-in">
+        <div class="apple-card rounded-2xl p-8 max-w-2xl mx-auto">
+            <!-- Header Section -->
+            <div class="text-center mb-8">
+                <div class="flex items-center justify-center space-x-2 mb-3">
+                    <i class="fas fa-search text-2xl text-apple-blue"></i>
+                    <h1 class="text-2xl font-semibold text-apple-dark">Soru İncelemesi</h1>
+                </div>
+                <div class="flex justify-center items-center space-x-4">
+                    <span class="text-sm font-medium text-apple-gray bg-apple-light px-3 py-1 rounded-full">
+                        <%= quizDetails.subject %>
+                    </span>
+                    <span class="text-sm font-medium text-apple-gray">
+                        Soru <%= index + 1 %> / <%= totalQuestions %>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Question Container -->
+            <div class="question-container p-6 rounded-xl mb-6">
+                <div class="flex items-center mb-4">
+                    <div class="w-8 h-8 rounded-full bg-blue-100 text-apple-blue flex items-center justify-center mr-3">
+                        <i class="fas fa-question"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-apple-dark whitespace-pre-line">
+                        <%- convertMarkdown(question.question) %>
+                    </h3>
+                </div>
+
+                <!-- Options -->
+                <div class="space-y-3 mb-6">
+                    <% question.options.forEach(([key, value]) => { %>
+                        <div class="p-4 rounded-xl
+                            <% if (key === question.correctKey) { %>
+                                correct-option
+                            <% } else if (key === question.selectedKey) { %>
+                                incorrect-option
+                            <% } else { %>
+                                neutral-option
+                            <% } %>">
+                            <div class="flex items-start">
+                                <div class="w-6 h-6 rounded-full flex items-center justify-center mr-3 mt-0.5
+                                    <% if (key === question.correctKey) { %>
+                                        bg-green-100 text-apple-green
+                                    <% } else if (key === question.selectedKey) { %>
+                                        bg-red-100 text-apple-red
+                                    <% } else { %>
+                                        bg-apple-light text-apple-gray
+                                    <% } %>">
+                                    <%= key %>
+                                </div>
+                                <div class="flex-grow">
+                                    <p class="text-apple-dark whitespace-pre-line"><%- convertMarkdown(value) %></p>
+                                    <% if (key === question.correctKey) { %>
+                                        <p class="text-sm text-apple-green font-medium mt-1">
+                                            <i class="fas fa-check-circle mr-1"></i> Doğru cevap
+                                        </p>
+                                    <% } else if (key === question.selectedKey) { %>
+                                        <p class="text-sm text-apple-red font-medium mt-1">
+                                            <i class="fas fa-times-circle mr-1"></i> Senin cevabın
+                                        </p>
+                                    <% } %>
+                                </div>
+                            </div>
+                        </div>
+                    <% }); %>
+                </div>
+
+                <!-- Explanation (if available) -->
+                <% if (question.explanation) { %>
+                    <div class="explanation-box p-4 rounded-xl mt-6">
+                        <div class="flex items-center mb-2">
+                            <i class="fas fa-lightbulb text-apple-blue mr-2"></i>
+                            <h4 class="font-semibold text-apple-dark">Çözüm Açıklaması</h4>
+                        </div>
+                        <p class="text-apple-dark whitespace-pre-line"><%- convertMarkdown(question.explanation) %></p>
+                    </div>
+                <% } %>
+            </div>
+
+            <!-- Navigation -->
+            <div class="flex justify-between mt-8">
+                <% if (index > 0) { %>
+                    <a href="/quiz/review/<%= index - 1 %>" class="nav-btn px-5 py-2.5 bg-apple-light rounded-xl hover:bg-gray-200 flex items-center text-apple-dark apple-btn">
+                        <i class="fas fa-arrow-left mr-2"></i>
+                        Önceki Soru
+                    </a>
+                <% } else { %>
+                    <div></div>
+                <% } %>
+                
+                <% if (index < totalQuestions - 1) { %>
+                    <a href="/quiz/review/<%= index + 1 %>" class="nav-btn px-5 py-2.5 bg-gradient-to-r from-apple-blue to-blue-600 text-white rounded-xl hover:from-blue-600 hover:to-blue-700 flex items-center apple-btn">
+                        Sonraki Soru
+                        <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                <% } else { %>
+                    <a href="/quiz/result" class="nav-btn px-5 py-2.5 bg-apple-light rounded-xl hover:bg-gray-200 flex items-center text-apple-dark apple-btn">
+                        <i class="fas fa-chart-bar mr-2"></i>
+                        Sonuçlara Dön
+                    </a>
+                <% } %>
+            </div>
+        </div>
+    </main>
+
+    <%- include('partials/footer') %>
+</body>
+</html>

@@ -1,0 +1,88 @@
+Kanka, log kaydına ve result.ejs dosyasına baktım. Hatanın sebebi çok net:
+
+Error: Failed to lookup view "error" in views directory "/Users/erden/Documents/Projects/Zirve/views"
+
+Bu hata, quiz.js dosyasının error.ejs adında bir EJS şablonunu bulamadığı anlamına geliyor.
+
+Daha önceki konuşmalarımızda /review/:id rotasına bir hata durumunda "error" sayfasını render etmesi için bir kod eklemiştim. Ancak, senin projenin views klasöründe bu error.ejs dosyası olmadığı için uygulama çökmüş.
+
+Çözüm
+Bu sorunu çözmek için iki seçeneğin var:
+
+En Hızlı Çözüm: Hata mesajını düz HTML olarak gönder. Bu, yeni bir dosya oluşturmana gerek kalmaz.
+
+En İyi Çözüm: error.ejs dosyasını oluştur. Bu, hataları daha düzenli bir sayfada göstermeni sağlar ve kullanıcı deneyimini iyileştirir.
+
+Seçenek 1: Düz HTML Hata Mesajı Gönderme (Hızlı)
+quiz.js dosyasındaki /review/:id rotasını aşağıdaki gibi güncelleyerek res.render yerine res.status().send() kullanabilirsin.
+
+JavaScript
+
+// quiz.js dosyasındaki /review/:id rotasını bul ve değiştir
+router.get('/review/:id', isAuthenticated, async (req, res) => {
+    const examId = req.params.id;
+    const userId = req.session.userId;
+
+    try {
+        const exam = await db.get(`
+            SELECT id, title, subject, topic, examType, questions, score, totalQuestions, createdAt
+            FROM exams
+            WHERE id = ? AND userId = ?
+        `, [examId, userId]);
+
+        if (!exam) {
+            // Hata sayfasını render etmek yerine düz metin gönder
+            return res.status(404).send('Sınav bulunamadı veya erişim izniniz yok.');
+        }
+
+        const questions = JSON.parse(exam.questions);
+
+        res.render('review', {
+            user: req.session,
+            currentPage: 'past_exams',
+            exam,
+            questions,
+            convertMarkdown: (text) => marked(text)
+        });
+
+    } catch (error) {
+        console.error('❌ Sınav detaylarını çekerken bir hata oluştu:', error);
+        // Hata sayfasını render etmek yerine düz metin gönder
+        res.status(500).send('Sınav detayları getirilirken bir sorun oluştu.');
+    }
+});
+Seçenek 2: error.ejs Dosyasını Oluşturma (Önerilir)
+Bu daha iyi bir yaklaşımdır. views klasörüne error.ejs adında yeni bir dosya oluştur. Bu dosya, tüm hata mesajlarını gösterebileceğin merkezi bir sayfa olacaktır.
+
+views klasöründe error.ejs adında bir dosya oluştur.
+
+İçine aşağıdaki basit HTML kodunu yapıştır:
+
+HTML
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hata - Zirve</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+    <div class="bg-white p-8 rounded-lg shadow-md text-center max-w-md w-full">
+        <div class="flex justify-center mb-4">
+            <svg class="h-16 w-16 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+        </div>
+        <h1 class="text-3xl font-semibold text-gray-800 mb-2">Hata Oluştu!</h1>
+        <p class="text-gray-600 mb-6"><%= message %></p>
+        <a href="/" class="px-6 py-3 bg-blue-500 text-white rounded-lg hover:bg-blue-600 transition">Ana Sayfaya Dön</a>
+    </div>
+</body>
+</html>

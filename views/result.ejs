@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sınav Sonuçları - ExaminAI</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'apple-light': '#f5f5f7',
+                        'apple-dark': '#1d1d1f',
+                        'apple-blue': '#0071e3',
+                        'apple-gray': '#86868b',
+                        'apple-green': '#34c759',
+                        'apple-purple': '#af52de',
+                        'apple-red': '#ff3b30'
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-out',
+                        'fade-in-up': 'fadeInUp 0.5s ease-out',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #f5f5f7 0%, #ffffff 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        .apple-card {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.8);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        .apple-btn {
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+        .apple-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 113, 227, 0.2);
+        }
+        .score-circle {
+            width: 150px;
+            height: 150px;
+            border-width: 8px;
+        }
+        @media (min-width: 640px) {
+            .score-circle {
+                width: 180px;
+                height: 180px;
+            }
+        }
+        .correct-answer {
+            background-color: #f0fdf4;
+            border-left: 4px solid #34c759;
+        }
+        .wrong-answer {
+            background-color: #fef2f2;
+            border-left: 4px solid #ff3b30;
+        }
+        .progress-bar {
+            height: 8px;
+            border-radius: 4px;
+            background-color: #e5e5ea;
+        }
+        .progress-fill {
+            height: 100%;
+            border-radius: 4px;
+            background-color: #0071e3;
+            transition: width 0.5s ease;
+        }
+        .question-item {
+            transition: all 0.2s ease;
+        }
+        .question-item:hover {
+            transform: translateY(-2px);
+        }
+        .nav-container {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+    </style>
+</head>
+<body class="text-apple-dark">
+    <!-- Simple Navigation -->
+    <nav class="nav-container py-4 px-6 w-full">
+        <div class="max-w-6xl mx-auto flex justify-between items-center">
+            <a href="/" class="text-xl font-semibold text-apple-dark flex items-center">
+                <i class="fas fa-home text-apple-blue mr-2"></i>
+                ExaminAI
+            </a>
+            <a href="/quiz" class="apple-btn bg-gradient-to-r from-apple-blue to-blue-600 text-white px-4 py-2 rounded-lg">
+                <i class="fas fa-plus-circle mr-2"></i>
+                Yeni Sınav
+            </a>
+        </div>
+    </nav>
+
+    <main class="flex-grow container mx-auto px-4 py-8 animate-fade-in">
+        <div class="apple-card rounded-2xl p-6 sm:p-8 max-w-2xl mx-auto">
+            <!-- Header Section -->
+            <div class="text-center mb-6 sm:mb-8">
+                <div class="flex items-center justify-center space-x-2 mb-3">
+                    <i class="fas fa-chart-bar text-2xl text-apple-blue"></i>
+                    <h1 class="text-2xl font-semibold text-apple-dark">Sınav Sonuçları</h1>
+                </div>
+                <p class="text-apple-gray mb-4 sm:mb-6">
+                    <%= quizDetails.subject %> • <%= quizDetails.topic || 'Genel Konular' %>
+                </p>
+                
+                <!-- Score Summary -->
+                <div class="flex flex-col items-center mb-6 sm:mb-8">
+                    <div class="score-circle rounded-full border-apple-light border-8 flex flex-col items-center justify-center mb-4">
+                        <span class="text-3xl sm:text-4xl font-bold bg-gradient-to-r from-apple-blue to-blue-600 bg-clip-text text-transparent"><%= totalCorrect %></span>
+                        <span class="text-apple-gray text-sm sm:text-base">/ <%= totalQuestions %></span>
+                        <span class="text-xs sm:text-sm text-apple-gray mt-1">Doğru Cevap</span>
+                    </div>
+                    
+                    <div class="w-full max-w-xs">
+                        <p class="text-xs sm:text-sm text-apple-gray mb-1 flex justify-between">
+                            <span>Başarı Oranı</span>
+                            <span><%= Math.round((totalCorrect / totalQuestions) * 100) %>%</span>
+                        </p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: <%= (totalCorrect / totalQuestions) * 100 %>%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Time and Details -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 mb-6 sm:mb-8">
+                <div class="bg-apple-light p-3 sm:p-4 rounded-lg sm:rounded-xl">
+                    <p class="text-xs sm:text-sm text-apple-gray mb-1">Geçen Süre</p>
+                    <p class="font-medium text-sm sm:text-base">
+                        <i class="fas fa-clock text-apple-blue mr-2"></i>
+                        <% if (typeof timeSpent !== 'undefined') { %>
+                            <%= Math.floor(timeSpent / 60) %> dakika <%= timeSpent % 60 %> saniye
+                        <% } else { %>
+                            Veri yok
+                        <% } %>
+                    </p>
+                </div>
+                <div class="bg-apple-light p-3 sm:p-4 rounded-lg sm:rounded-xl">
+                    <p class="text-xs sm:text-sm text-apple-gray mb-1">Ortalama Süre</p>
+                    <p class="font-medium text-sm sm:text-base">
+                        <i class="fas fa-stopwatch text-apple-blue mr-2"></i>
+                        <% if (typeof timeSpent !== 'undefined' && totalQuestions > 0) { %>
+                            <%= Math.floor((timeSpent / totalQuestions) / 60) %>:<%= String(Math.floor((timeSpent / totalQuestions) % 60)).padStart(2, '0') %> dk/soru
+                        <% } else { %>
+                            Veri yok
+                        <% } %>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Question Results -->
+            <div class="mb-6 sm:mb-8">
+                <h2 class="text-lg font-semibold text-apple-dark mb-3 sm:mb-4 flex items-center">
+                    <i class="fas fa-list-check text-apple-blue mr-2"></i>
+                    Soru Detayları
+                </h2>
+                
+                <div class="space-y-2 sm:space-y-3">
+                    <% resultData.forEach((result, index) => { %>
+                        <a href="/quiz/review/<%= index %>" class="block question-item">
+                            <div class="flex items-center justify-between p-3 sm:p-4 rounded-lg sm:rounded-xl transition-colors hover:bg-apple-light
+                                <%= result.isCorrect ? 'correct-answer' : 'wrong-answer' %>">
+                                <div class="flex items-center">
+                                    <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-full flex items-center justify-center mr-2 sm:mr-3
+                                        <%= result.isCorrect ? 'bg-green-100 text-apple-green' : 'bg-red-100 text-apple-red' %>">
+                                        <i class="fas <%= result.isCorrect ? 'fa-check' : 'fa-xmark' %> text-xs sm:text-sm"></i>
+                                    </div>
+                                    <span class="font-medium text-sm sm:text-base">Soru <%= index + 1 %></span>
+                                </div>
+                                <div class="text-xs sm:text-sm text-apple-gray flex items-center">
+                                    <span>İncele</span>
+                                    <i class="fas fa-chevron-right ml-1 sm:ml-2 text-xs"></i>
+                                </div>
+                            </div>
+                        </a>
+                    <% }); %>
+                </div>
+            </div>
+
+            <!-- Actions -->
+            <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4">
+                <a href="/quiz" class="flex-1 bg-gradient-to-r from-apple-blue to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white font-medium py-2 sm:py-3 px-4 sm:px-6 rounded-lg sm:rounded-xl text-center apple-btn text-sm sm:text-base">
+                    <i class="fas fa-plus-circle mr-2"></i>
+                    Yeni Sınav
+                </a>
+                <a href="/dashboard" class="flex-1 bg-apple-light hover:bg-gray-200 text-apple-dark font-medium py-2 sm:py-3 px-4 sm:px-6 rounded-lg sm:rounded-xl text-center apple-btn text-sm sm:text-base">
+                    <i class="fas fa-home mr-2"></i>
+                    Ana Sayfa
+                </a>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

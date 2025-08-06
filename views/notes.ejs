@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notlarım - Zirve</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'apple-light': '#f5f5f7',
+                        'apple-dark': '#1d1d1f',
+                        'apple-blue': '#0071e3',
+                        'apple-gray': '#86868b',
+                        'apple-green': '#34c759',
+                        'apple-red': '#ff3b30',
+                        'apple-purple': '#af52de',
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.3s ease-out',
+                        'fade-in-up': 'fadeInUp 0.4s ease-out',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, #f5f5f7 0%, #ffffff 100%);
+        }
+        .apple-card {
+            backdrop-filter: blur(10px);
+            background: rgba(255, 255, 255, 0.8);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+        .note-card {
+            transition: all 0.3s ease;
+            border: 1px solid rgba(134, 134, 139, 0.1);
+        }
+        .note-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 113, 227, 0.1);
+        }
+        .main-content {
+            background-image: radial-gradient(circle at 1px 1px, #e5e5ea 1px, transparent 0);
+            background-size: 20px 20px;
+        }
+    </style>
+</head>
+<body class="text-apple-dark">
+    <%- include('partials/sidebar', { user: user, currentPage: 'notes' }) %>
+    
+    <div class="main-content pl-0 md:pl-64">
+        <div class="p-8">
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8">
+                <div class="mb-6 md:mb-0">
+                    <h2 class="text-3xl font-semibold flex items-center">
+                        <i class="fas fa-sticky-note mr-3 text-apple-blue"></i>
+                        <span class="bg-gradient-to-r from-apple-blue to-blue-600 bg-clip-text text-transparent">Notlarım</span>
+                    </h2>
+                    <p class="text-apple-gray mt-2">Öğrenme yolculuğunuzdaki değerli notlarınız</p>
+                </div>
+                
+                <div class="apple-card p-4 rounded-xl">
+                    <div class="text-center">
+                        <p class="text-2xl font-bold text-apple-blue"><%= notes ? notes.length : 0 %></p>
+                        <p class="text-sm text-apple-gray">Toplam Not</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4 mb-8">
+                <a href="/notes/new" class="apple-btn px-5 py-3 bg-gradient-to-r from-apple-blue to-blue-500 text-white font-semibold rounded-xl flex items-center w-full md:w-auto justify-center">
+                    <i class="fas fa-plus-circle mr-2"></i> 
+                    <span>Yeni Not Ekle</span>
+                </a>
+                
+                <div class="relative w-full md:w-64">
+                    <input 
+                        type="text" 
+                        id="searchInput" 
+                        placeholder="Notlarda ara..." 
+                        class="w-full pl-10 pr-4 py-2 rounded-xl border border-gray-200 focus:border-apple-blue focus:ring-2 focus:ring-blue-100 transition"
+                    />
+                    <i class="fas fa-search absolute left-3 top-1/2 -translate-y-1/2 text-apple-gray"></i>
+                </div>
+            </div>
+
+            <div id="notesList" class="grid gap-6 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
+                <% if (notes && notes.length > 0) { %>
+                    <% notes.forEach(function(note, index) { %>
+                        <div 
+                            class="note-card apple-card p-6 rounded-xl flex flex-col animate-fade-in-up" 
+                            data-id="<%= note.id %>"
+                            style="animation-delay: <%= index * 0.05 %>s"
+                        >
+                            <div class="flex justify-between items-start mb-4">
+                                <div class="flex-1 min-w-0">
+                                    <h3 class="text-xl font-semibold text-apple-dark truncate"><%= note.title || 'Başlıksız Not' %></h3>
+                                    <div class="text-xs font-medium text-apple-gray bg-gray-100 px-2 py-1 rounded-full inline-block mt-2">
+                                        <i class="fas fa-file-text mr-1"></i> Not
+                                    </div>
+                                </div>
+                                <div class="flex space-x-2">
+                                    <a 
+                                        href="/notes/edit/<%= note.id %>" 
+                                        class="p-2 rounded-full hover:bg-gray-100 text-apple-blue" 
+                                        title="Düzenle"
+                                    >
+                                        <i class="fas fa-edit"></i>
+                                    </a>
+                                    <button 
+                                        class="p-2 rounded-full hover:bg-gray-100 text-apple-red" 
+                                        data-id="<%= note.id %>" 
+                                        title="Sil"
+                                    >
+                                        <i class="fas fa-trash-alt"></i>
+                                    </button>
+                                </div>
+                            </div>
+                            
+                            <div class="text-apple-gray line-clamp-3 mb-4">
+                                <% 
+                                    let contentPreview = note.content || '';
+                                    if (contentPreview.length > 150) {
+                                        contentPreview = contentPreview.substring(0, 150) + '...';
+                                    }
+                                %>
+                                <%- contentPreview %>
+                            </div>
+                            
+                            <div class="mt-auto flex justify-between items-center text-sm text-apple-gray border-t pt-4">
+                                <div class="flex items-center">
+                                    <i class="fas fa-clock mr-2"></i>
+                                    <span><%= note.createdAt ? new Date(note.createdAt).toLocaleDateString('tr-TR', { 
+                                        day: 'numeric', 
+                                        month: 'short', 
+                                        year: 'numeric',
+                                        hour: '2-digit',
+                                        minute: '2-digit'
+                                    }) : 'Tarih bilinmiyor' %></span>
+                                </div>
+                            </div>
+                        </div>
+                    <% }); %>
+                <% } else { %>
+                    <div class="empty-state col-span-full apple-card flex flex-col items-center justify-center py-16 rounded-xl text-center animate-fade-in">
+                        <div class="text-6xl text-gray-300 mb-4">
+                            <i class="fas fa-sticky-note"></i>
+                        </div>
+                        <h3 class="text-2xl font-semibold text-apple-dark">Henüz not yok</h3>
+                        <p class="text-apple-gray mt-2">İlk notunuzu oluşturmak için "Yeni Not Ekle" butonuna tıklayın</p>
+                        <a href="/notes/new" class="empty-state-btn mt-6 bg-blue-100 text-apple-blue hover:bg-blue-200 transition-colors py-3 px-6 rounded-full font-medium">
+                            <i class="fas fa-plus mr-2"></i> İlk Notumu Oluştur
+                        </a>
+                    </div>
+                <% } %>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Arama fonksiyonu
+            const searchInput = document.getElementById('searchInput');
+            searchInput.addEventListener('input', (e) => {
+                const searchTerm = e.target.value.toLowerCase();
+                const noteCards = document.querySelectorAll('.note-card');
+                
+                noteCards.forEach(card => {
+                    const title = card.querySelector('h3').textContent.toLowerCase();
+                    const content = card.querySelector('div.text-apple-gray').textContent.toLowerCase();
+                    
+                    if (title.includes(searchTerm) || content.includes(searchTerm)) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+
+            // Not silme
+            const notesList = document.getElementById('notesList');
+            notesList.addEventListener('click', async (e) => {
+                if (e.target.closest('button[title="Sil"]')) {
+                    const button = e.target.closest('button');
+                    const noteId = button.dataset.id;
+                    const noteCard = button.closest('.note-card');
+                    const noteTitle = noteCard.querySelector('h3').textContent;
+
+                    if (confirm(`"${noteTitle}" adlı notu silmek istediğinizden emin misiniz?`)) {
+                        try {
+                            noteCard.classList.add('animate__animated', 'animate__fadeOut');
+                            
+                            const response = await fetch(`/api/notes/${noteId}`, {
+                                method: 'DELETE',
+                            });
+
+                            if (response.ok) {
+                                setTimeout(() => {
+                                    showNotification('Not başarıyla silindi!', 'success');
+                                    noteCard.remove();
+                                }, 500);
+                            } else {
+                                const data = await response.json();
+                                throw new Error(data.error || 'Bir sorun oluştu.');
+                            }
+                        } catch (error) {
+                            console.error('Not silme hatası:', error);
+                            noteCard.classList.remove('animate__fadeOut');
+                            showNotification(`Hata: ${error.message}`, 'error');
+                        }
+                    }
+                }
+            });
+
+            function showNotification(message, type = 'info') {
+                const notification = document.createElement('div');
+                notification.className = `fixed bottom-4 right-4 z-50 p-4 rounded-xl shadow-lg flex items-center space-x-3 text-white animate__animated animate__fadeInRight bg-${type === 'success' ? 'green' : 'red'}-500`;
+                notification.innerHTML = `
+                    <i class="fas fa-${type === 'success' ? 'check-circle' : 'exclamation-circle'}"></i>
+                    <span>${message}</span>
+                `;
+                
+                document.body.appendChild(notification);
+                
+                setTimeout(() => {
+                    notification.classList.add('animate__fadeOutRight');
+                    setTimeout(() => notification.remove(), 500);
+                }, 3000);
+            }
+        });
+    </script>
+</body>
+</html>

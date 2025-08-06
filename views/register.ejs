@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Zirve - Kayıt Ol</title>
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;500;600;700&display=swap');
+        
+        :root {
+            --primary: #0071e3;
+            --primary-light: rgba(0, 113, 227, 0.1);
+            --text: #1d1d1f;
+            --text-light: #86868b;
+            --bg: #f5f5f7;
+            --card-bg: rgba(255, 255, 255, 0.8);
+            --border: rgba(134, 134, 139, 0.2);
+            --grid-color: rgba(0, 0, 0, 0.1);
+            /* Night mode variables */
+            --night-bg: #1a1a1a;
+            --night-card-bg: rgba(35, 35, 35, 0.9);
+            --night-text: #e6e6e6;
+            --night-text-light: #999999;
+            --night-border: rgba(255, 255, 255, 0.15);
+            --night-grid-color: rgba(255, 255, 255, 0.07);
+        }
+
+        .night-mode {
+            --bg: var(--night-bg);
+            --card-bg: var(--night-card-bg);
+            --text: var(--night-text);
+            --text-light: var(--night-text-light);
+            --border: var(--night-border);
+            --grid-color: var(--night-grid-color);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, sans-serif;
+            width: 100vw;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: var(--bg);
+            background-image: 
+                linear-gradient(var(--grid-color) 0.1em, transparent 0.1em), 
+                linear-gradient(90deg, var(--grid-color) 0.1em, transparent 0.1em);
+            background-size: 1.5em 1.5em;
+            animation: gridMove 20s linear infinite;
+            color: var(--text);
+            overflow-x: hidden;
+            transition: background 0.3s ease, color 0.3s ease;
+            padding: 20px;
+        }
+        
+        @keyframes gridMove {
+            0% { background-position: 0 0, 0 0; }
+            100% { background-position: 1.5em 1.5em, 1.5em 1.5em; }
+        }
+
+        .password-wrapper {
+            position: relative;
+        }
+
+        .password-wrapper input {
+            padding-right: 45px;
+        }
+
+        .toggle-password {
+            position: absolute;
+            top: 50%;
+            right: 15px;
+            transform: translateY(-50%);
+            cursor: pointer;
+            color: var(--text-light);
+            font-size: 1rem;
+            transition: color 0.2s ease;
+        }
+
+        .toggle-password:hover {
+            color: var(--primary);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 450px;
+            padding: 40px 30px;
+            background: var(--card-bg);
+            border-radius: 20px;
+            border: 1px solid var(--border);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+            backdrop-filter: blur(10px);
+            text-align: center;
+            animation: fadeInUp 1s ease forwards;
+            transition: background 0.3s ease, border 0.3s ease;
+        }
+
+        .container h1 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .container p {
+            color: var(--text-light);
+            margin-bottom: 2rem;
+            font-size: 1rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.25rem;
+            text-align: left;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 15px;
+        }
+
+        .form-row .form-group {
+            flex: 1;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--text);
+            transition: color 0.3s ease;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 12px 16px;
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.95);
+            color: var(--text);
+            transition: all 0.3s ease;
+            font-size: 16px;
+            font-family: inherit;
+        }
+
+        .night-mode .form-group input,
+        .night-mode .form-group select {
+            background: rgba(45, 45, 45, 0.95);
+        }
+
+        .form-group input::placeholder {
+            color: var(--text-light);
+            opacity: 0.8;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 2px var(--primary-light);
+        }
+
+        .btn-primary {
+            display: inline-block;
+            width: 100%;
+            padding: 16px 32px;
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            box-shadow: 0 4px 15px rgba(0, 113, 227, 0.3);
+            position: relative;
+            overflow: hidden;
+            margin-top: 1rem;
+            text-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+            animation: buttonGlow 2s ease-in-out infinite;
+            font-size: 16px;
+        }
+
+        @keyframes buttonGlow {
+            0% {
+                text-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+                box-shadow: 0 4px 15px rgba(0, 113, 227, 0.3);
+            }
+            50% {
+                text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+                box-shadow: 0 4px 20px rgba(0, 113, 227, 0.5);
+            }
+            100% {
+                text-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+                box-shadow: 0 4px 15px rgba(0, 113, 227, 0.3);
+            }
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 113, 227, 0.4);
+        }
+
+        .btn-primary::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(rgba(255,255,255,0.1), rgba(255,255,255,0));
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        
+        .btn-primary:hover::after {
+            opacity: 1;
+        }
+
+        .message-box {
+            padding: 1rem;
+            margin-bottom: 1.5rem;
+            border-radius: 10px;
+            text-align: left;
+            animation: slideIn 0.5s ease;
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateX(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        .message-box.error {
+            background-color: #ffebee;
+            color: #d32f2f;
+            border: 1px solid #d32f2f;
+        }
+
+        .night-mode .message-box.error {
+            background-color: #3a1c1c;
+            border: 1px solid #d32f2f;
+        }
+
+        .message-box.success {
+            background-color: #e8f5e9;
+            color: #388e3c;
+            border: 1px solid #388e3c;
+        }
+
+        .night-mode .message-box.success {
+            background-color: #1e3a1e;
+            border: 1px solid #388e3c;
+        }
+
+        .switch-page {
+            margin-top: 1.5rem;
+            color: var(--text-light);
+            font-size: 0.95rem;
+        }
+
+        .switch-page a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .switch-page a:hover {
+            text-decoration: underline;
+        }
+
+        .theme-toggle-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 1000;
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            color: var(--text);
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .theme-toggle-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                transform: translateY(30px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /* Tablet Responsive */
+        @media screen and (max-width: 1024px) and (min-width: 769px) {
+            .container {
+                max-width: 500px;
+                padding: 50px 40px;
+            }
+        }
+
+        /* Mobile ve Tablet için */
+        @media screen and (max-width: 768px) {
+            body {
+                padding: 15px;
+                align-items: flex-start;
+                padding-top: 80px;
+            }
+
+            .container {
+                padding: 30px 20px;
+                max-width: 100%;
+                border-radius: 15px;
+            }
+
+            .container h1 {
+                font-size: 2rem;
+            }
+
+            .form-row {
+                flex-direction: column;
+                gap: 0;
+            }
+
+            .theme-toggle-btn {
+                top: 15px;
+                right: 15px;
+                width: 45px;
+                height: 45px;
+                font-size: 1.1rem;
+            }
+
+            .form-group input,
+            .form-group select {
+                padding: 12px 16px;
+            }
+
+            .btn-primary {
+                padding: 14px 24px;
+            }
+        }
+
+        /* Küçük telefon ekranları */
+        @media screen and (max-width: 480px) {
+            body {
+                padding: 10px;
+                padding-top: 60px;
+            }
+
+            .container {
+                padding: 25px 15px;
+                border-radius: 12px;
+            }
+
+            .container h1 {
+                font-size: 1.8rem;
+                margin-bottom: 0.8rem;
+            }
+
+            .container p {
+                font-size: 0.9rem;
+                margin-bottom: 1.5rem;
+            }
+
+            .theme-toggle-btn {
+                top: 10px;
+                right: 10px;
+                width: 40px;
+                height: 40px;
+                font-size: 1rem;
+            }
+
+            .form-group {
+                margin-bottom: 1rem;
+            }
+
+            .form-group label {
+                font-size: 0.9rem;
+                margin-bottom: 0.4rem;
+            }
+
+            .form-group input,
+            .form-group select {
+                padding: 10px 14px;
+                font-size: 16px;
+                border-radius: 8px;
+            }
+
+            .btn-primary {
+                padding: 12px 20px;
+                font-size: 15px;
+                border-radius: 25px;
+            }
+
+            .message-box {
+                padding: 0.8rem;
+                font-size: 0.9rem;
+                border-radius: 8px;
+            }
+
+            .switch-page {
+                font-size: 0.85rem;
+                margin-top: 1.2rem;
+            }
+        }
+
+        /* Çok küçük ekranlar */
+        @media screen and (max-width: 360px) {
+            .container {
+                padding: 20px 12px;
+            }
+
+            .container h1 {
+                font-size: 1.6rem;
+            }
+
+            .form-group input,
+            .form-group select {
+                padding: 8px 12px;
+            }
+
+            .btn-primary {
+                padding: 10px 16px;
+            }
+        }
+
+        /* Landscape mode için */
+        @media screen and (max-height: 600px) and (orientation: landscape) {
+            body {
+                padding-top: 20px;
+                align-items: flex-start;
+            }
+
+            .container {
+                padding: 20px;
+                margin: 10px 0;
+            }
+
+            .container h1 {
+                font-size: 1.8rem;
+                margin-bottom: 0.5rem;
+            }
+
+            .container p {
+                margin-bottom: 1rem;
+                font-size: 0.9rem;
+            }
+
+            .form-group {
+                margin-bottom: 0.8rem;
+            }
+
+            .form-row {
+                flex-direction: row;
+            }
+        }
+    </style>
+</head>
+<body>
+    <button id="themeToggleBtn" class="theme-toggle-btn">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <div class="container">
+        <h1>Kayıt Ol</h1>
+        <p>Hesabını oluştur ve eğitim yolculuğuna başla.</p>
+
+        <% if (error) { %>
+            <div class="message-box error"><%= error %></div>
+        <% } %>
+
+        <form action="/register" method="POST">
+            <div class="form-group">
+                <label for="username">Kullanıcı Adı</label>
+                <input type="text" id="username" name="username" placeholder="Kullanıcı adınızı girin" required>
+            </div>
+
+            <div class="form-group">
+                <label for="name">İsim Soyisim</label>
+                <input type="text" id="name" name="name" placeholder="Adınız ve soyadınız" required>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="class">Sınıf</label>
+                    <select id="class" name="class" required>
+                        <option value="">Sınıf Seçin</option>
+                        <option value="9">9. Sınıf</option>
+                        <option value="10">10. Sınıf</option>
+                        <option value="11">11. Sınıf</option>
+                        <option value="12">12. Sınıf</option>
+                        <option value="Mezun">Mezun</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="field">Alan</label>
+                    <select id="field" name="field">
+                        <option value="">Alan Seçin</option>
+                        <option value="Sayısal">Sayısal</option>
+                        <option value="Sözel">Sözel</option>
+                        <option value="Eşit Ağırlık">Eşit Ağırlık</option>
+                        <option value="Dil">Dil</option>
+                        <option value="">Diğer / Belirtilmemiş</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="email">E-posta</label>
+                <input type="email" id="email" name="email" placeholder="ornek@email.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="password">Şifre</label>
+                <div class="password-wrapper">
+                    <input type="password" id="password" name="password" placeholder="Güçlü bir şifre oluşturun" required>
+                    <span toggle="#password" class="toggle-password"><i class="fas fa-eye"></i></span>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Telefon (Opsiyonel)</label>
+                <input type="text" id="phone" name="phone" placeholder="05XX XXX XX XX">
+            </div>
+
+            <button type="submit" class="btn-primary">Kayıt Ol</button>
+        </form>
+
+        <div class="switch-page">
+            Zaten hesabın var mı? <a href="/login">Giriş Yap</a>
+        </div>
+    </div>
+
+    <script>
+        // Theme toggle functionality
+        document.addEventListener('DOMContentLoaded', () => {
+            const themeToggleBtn = document.getElementById('themeToggleBtn');
+            const body = document.body;
+
+            // Check localStorage for theme preference on page load
+            const currentTheme = localStorage.getItem('theme');
+            if (currentTheme === 'night') {
+                body.classList.add('night-mode');
+                themeToggleBtn.innerHTML = '<i class="fas fa-sun"></i>';
+            } else {
+                themeToggleBtn.innerHTML = '<i class="fas fa-moon"></i>';
+            }
+
+            // Theme toggle button click handler
+            themeToggleBtn.addEventListener('click', () => {
+                body.classList.toggle('night-mode');
+
+                if (body.classList.contains('night-mode')) {
+                    localStorage.setItem('theme', 'night');
+                    themeToggleBtn.innerHTML = '<i class="fas fa-sun"></i>';
+                } else {
+                    localStorage.setItem('theme', 'light');
+                    themeToggleBtn.innerHTML = '<i class="fas fa-moon"></i>';
+                }
+            });
+        });
+        
+        // Password visibility toggle
+        document.querySelectorAll('.toggle-password').forEach((toggle) => {
+            toggle.addEventListener('click', function () {
+                const input = document.querySelector(this.getAttribute('toggle'));
+                const icon = this.querySelector('i');
+
+                if (input.type === 'password') {
+                    input.type = 'text';
+                    icon.classList.remove('fa-eye');
+                    icon.classList.add('fa-eye-slash');
+                } else {
+                    input.type = 'password';
+                    icon.classList.remove('fa-eye-slash');
+                    icon.classList.add('fa-eye');
+                }
+            });
+        });
+
+        // Form validation and enhancement
+        const form = document.querySelector('form');
+        const inputs = form.querySelectorAll('input[required], select[required]');
+
+        inputs.forEach(input => {
+            input.addEventListener('blur', function() {
+                if (!this.value.trim()) {
+                    this.style.borderColor = '#d32f2f';
+                } else {
+                    this.style.borderColor = 'var(--border)';
+                }
+            });
+
+            input.addEventListener('input', function() {
+                if (this.value.trim()) {
+                    this.style.borderColor = 'var(--primary)';
+                }
+            });
+        });
+
+        // Email validation
+        const emailInput = document.getElementById('email');
+        emailInput.addEventListener('blur', function() {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (this.value && !emailRegex.test(this.value)) {
+                this.style.borderColor = '#d32f2f';
+            }
+        });
+
+        // Password strength indicator (visual feedback)
+        const passwordInput = document.getElementById('password');
+        passwordInput.addEventListener('input', function() {
+            const password = this.value;
+            if (password.length >= 8 && /(?=.*[a-z])(?=.*[A-Z])(?=.*\d)/.test(password)) {
+                this.style.borderColor = '#4caf50';
+            } else if (password.length >= 6) {
+                this.style.borderColor = '#ff9800';
+            } else if (password.length > 0) {
+                this.style.borderColor = '#d32f2f';
+            }
+        });
+    </script>
+</body>
+</html>

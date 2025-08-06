@@ -1,0 +1,10 @@
+// middleware/checkAuth.js
+
+const checkAuth = (req, res, next) => {
+    if (!req.session.userId) {
+        return res.redirect('/login');
+    }
+    next();
+};
+
+export default checkAuth;
